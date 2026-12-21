@@ -42,7 +42,7 @@ if ( ! class_exists( 'Ocean_Extra_MailChimp_Widget' ) ) {
 
 			$api_key = get_option( 'owp_mailchimp_api_key', '' );
 			$list_id = get_option( 'owp_mailchimp_list_id' );
-			$email   = ( isset( $_POST['email'] ) && is_email( $_POST['email'] ) ) ? sanitize_email( $_POST['email'] ) : '';
+			$email   = ( isset( $_POST['email'] ) && is_string( $_POST['email'] ) && is_email( $_POST['email'] ) ) ? sanitize_email( $_POST['email'] ) : '';
 			$status  = false;
 
 
@@ -71,13 +71,13 @@ if ( ! class_exists( 'Ocean_Extra_MailChimp_Widget' ) ) {
 						'Authorization' => 'Basic ' . base64_encode( 'user:'. $apikey ),
 						'Content-Type'  => 'application/json'
 					),
-					'sslverify'   => apply_filters( 'ocean_oemc_ssl_verify', false),
+					'sslverify'   => apply_filters( 'ocean_oemc_ssl_verify', true ),
 					'body'        => wp_json_encode( $params )
 				);
 
 				$args = apply_filters( 'ocean_mailchimp_api_args', $args );
 
-				$request = wp_remote_post( $url, $args );
+				$request = $this->remote_post( $url, $args );
 
 				$request_code = ( is_array( $request ) ) ? $request['response']['code'] : '';
 
@@ -89,6 +89,47 @@ if ( ! class_exists( 'Ocean_Extra_MailChimp_Widget' ) ) {
 			wp_send_json( array(
 				'status' => $status
 			) );
+		}
+
+		/**
+		 * Sends the request to Mailchimp with the WordPress HTTP API, which checks the server's
+		 * SSL certificate. When the check itself fails, as on a server with an old or missing
+		 * certificate bundle, the request is sent once more without it, as versions before 2.7.0
+		 * always did, so subscribing keeps working there. Other errors are not retried, and a
+		 * request already sent without the check (the ocean_oemc_ssl_verify filter) is not sent twice.
+		 *
+		 * @since 2.7.0
+		 *
+		 * @param string $url  The address.
+		 * @param array  $args The request arguments of wp_remote_post().
+		 * @return array|WP_Error The response, or the error of the last try.
+		 */
+		private function remote_post( $url, $args ) {
+			$response = wp_remote_post( $url, $args );
+
+			if ( ( ! isset( $args['sslverify'] ) || false !== $args['sslverify'] ) && $this->is_ssl_error( $response ) ) {
+				$args['sslverify'] = false;
+				$response          = wp_remote_post( $url, $args );
+			}
+
+			return $response;
+		}
+
+		/**
+		 * Whether a request failed on the SSL connection or the certificate check (cURL errors 35,
+		 * 51, 60 and 77, or the streams transport's SSL errors), not on a slow or missing server.
+		 *
+		 * @since 2.7.0
+		 *
+		 * @param array|WP_Error $response The response of wp_remote_post().
+		 * @return bool
+		 */
+		private function is_ssl_error( $response ) {
+			if ( ! is_wp_error( $response ) || 'http_request_failed' !== $response->get_error_code() ) {
+				return false;
+			}
+
+			return 1 === preg_match( '/ssl|tls|certificate/i', $response->get_error_message() );
 		}
 
 		/**

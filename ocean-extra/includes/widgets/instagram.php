@@ -327,6 +327,8 @@ if ( ! class_exists( 'Ocean_Extra_Instagram_Widget' ) ) {
 
 			$username         	= isset( $args['username'] ) && !empty( $args['username'] ) ? $args['username'] : 'adidas';
 			$number 			= isset( $args['number'] ) ? $args['number'] : 10;
+			// An emptied field saves '', which array_slice() refuses on PHP 8.
+			$number 			= is_numeric( $number ) ? (int) $number : 10;
 			$display_header 	= isset( $args['display_header'] ) ? $args['display_header'] : 'no';
 			$avatar 			= isset( $args['avatar'] ) ? $args['avatar'] : '';
 			$picture_radius 	= isset( $args['picture_radius'] ) ? $args['picture_radius'] : 'rounded';
@@ -390,7 +392,7 @@ if ( ! class_exists( 'Ocean_Extra_Instagram_Widget' ) ) {
 								$output .= '<h3 class="oceanwp-instagram-username"><a href="https://instagram.com/'. esc_attr( $username ) .'/" target="_blank" rel="nofollow">'. $name .'</a></h3>';
 
 								if ( $description != '' ) {
-									$output .= '<p class="oceanwp-instagram-desc">'. do_shortcode( $description ) .'</p>';
+									$output .= '<p class="oceanwp-instagram-desc">'. do_shortcode( wp_kses_post( $description ) ) .'</p>';
 								}
 
 							$output .= '</div>';
@@ -438,7 +440,7 @@ if ( ! class_exists( 'Ocean_Extra_Instagram_Widget' ) ) {
 								$output .= '<h3 class="oceanwp-instagram-username"><a href="https://instagram.com/'. esc_attr( $username ) .'/" target="_blank" rel="nofollow">'. $name .'</a></h3>';
 
 								if ( $description != '' ) {
-									$output .= '<p class="oceanwp-instagram-desc">'. do_shortcode( $description ) .'</p>';
+									$output .= '<p class="oceanwp-instagram-desc">'. do_shortcode( wp_kses_post( $description ) ) .'</p>';
 								}
 
 							$output .= '</div>';
@@ -464,6 +466,22 @@ if ( ! class_exists( 'Ocean_Extra_Instagram_Widget' ) ) {
 		}
 
 		/**
+		 * Remembers a failed Instagram request for as long as images are cached, and returns its error.
+		 *
+		 * @since 2.7.0
+		 *
+		 * @param string $error_key Transient name.
+		 * @param string $code      Error code.
+		 * @param string $message   Error message.
+		 * @return WP_Error
+		 */
+		private function request_failed( $error_key, $code, $message ) {
+			set_transient( $error_key, array( 'code' => $code, 'message' => $message ), apply_filters( 'ocean_instagram_cache_time', HOUR_IN_SECONDS * 2 ) );
+
+			return new WP_Error( $code, $message );
+		}
+
+		/**
 		 * based on https://gist.github.com/cosmocatalano/4544576
 		 */
 		function instagram_data( $username ) {
@@ -482,24 +500,35 @@ if ( ! class_exists( 'Ocean_Extra_Instagram_Widget' ) ) {
 					break;
 			}
 
+			// A failed request is remembered as long as images are, so a page does not ask Instagram again on every view.
+			$error_key = 'ocean-insta-error-' . $transient_prefix . '-' . sanitize_title_with_dashes( $username );
+			$error     = get_transient( $error_key );
+			if ( is_array( $error ) && isset( $error['code'], $error['message'] ) ) {
+				return new WP_Error( $error['code'], $error['message'] );
+			}
+
 			if ( false === ( $instagram = get_transient( 'ocean-insta-' . $transient_prefix . '-' . sanitize_title_with_dashes( $username ) ) ) ) {
 
 				$remote = wp_remote_get( $url );
 
 				if ( is_wp_error( $remote ) ) {
-					return new WP_Error( 'site_down', esc_html__( 'Unable to communicate with Instagram.', 'ocean-extra' ) );
+					return $this->request_failed( $error_key, 'site_down', esc_html__( 'Unable to communicate with Instagram.', 'ocean-extra' ) );
 				}
 
 				if ( 200 !== wp_remote_retrieve_response_code( $remote ) ) {
-					return new WP_Error( 'invalid_response', esc_html__( 'Instagram did not return a 200.', 'ocean-extra' ) );
+					return $this->request_failed( $error_key, 'invalid_response', esc_html__( 'Instagram did not return a 200.', 'ocean-extra' ) );
 				}
 
 				$shards      = explode( 'window._sharedData = ', $remote['body'] );
+				// Instagram no longer puts this data in its pages (it serves a login page).
+				if ( ! isset( $shards[1] ) ) {
+					return $this->request_failed( $error_key, 'bad_json', esc_html__( 'Instagram has returned invalid data.', 'ocean-extra' ) );
+				}
 				$insta_json  = explode( ';</script>', $shards[1] );
 				$insta_array = json_decode( $insta_json[0], true );
 
 				if ( ! $insta_array ) {
-					return new WP_Error( 'bad_json', esc_html__( 'Instagram has returned invalid data.', 'ocean-extra' ) );
+					return $this->request_failed( $error_key, 'bad_json', esc_html__( 'Instagram has returned invalid data.', 'ocean-extra' ) );
 				}
 
 				if ( isset( $insta_array['entry_data']['ProfilePage'][0]['graphql']['user']['edge_owner_to_timeline_media']['edges'] ) ) {
@@ -507,11 +536,11 @@ if ( ! class_exists( 'Ocean_Extra_Instagram_Widget' ) ) {
 				} elseif ( isset( $insta_array['entry_data']['TagPage'][0]['graphql']['hashtag']['edge_hashtag_to_media']['edges'] ) ) {
 					$images = $insta_array['entry_data']['TagPage'][0]['graphql']['hashtag']['edge_hashtag_to_media']['edges'];
 				} else {
-					return new WP_Error( 'bad_json_2', esc_html__( 'Instagram has returned invalid data.', 'ocean-extra' ) );
+					return $this->request_failed( $error_key, 'bad_json_2', esc_html__( 'Instagram has returned invalid data.', 'ocean-extra' ) );
 				}
 
 				if ( ! is_array( $images ) ) {
-					return new WP_Error( 'bad_array', esc_html__( 'Instagram has returned invalid data.', 'ocean-extra' ) );
+					return $this->request_failed( $error_key, 'bad_array', esc_html__( 'Instagram has returned invalid data.', 'ocean-extra' ) );
 				}
 
 				$instagram = array();
@@ -541,6 +570,10 @@ if ( ! class_exists( 'Ocean_Extra_Instagram_Widget' ) ) {
 						'type'        => $type,
 					);
 				} // End foreach().
+
+				if ( empty( $instagram ) ) {
+					return $this->request_failed( $error_key, 'no_images', esc_html__( 'Instagram did not return any images.', 'ocean-extra' ) );
+				}
 
 				// do not set an empty transient - should help catch private or empty accounts.
 				if ( ! empty( $instagram ) ) {

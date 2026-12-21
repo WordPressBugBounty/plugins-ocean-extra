@@ -111,7 +111,6 @@ if ( ! class_exists( 'OE_Onboarding_Manager' ) ) {
 			$uri   = OE_URL . 'includes/onboarding/assets/dist/';
 			$asset = require OE_PATH . 'includes/onboarding/assets/dist/index.asset.php';
 			$deps  = $asset['dependencies'];
-			array_push($deps, 'wp-edit-post');
 
 			wp_enqueue_media();
 

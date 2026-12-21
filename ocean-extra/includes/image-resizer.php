@@ -118,8 +118,9 @@ if ( ! class_exists( 'Ocean_Extra_Resize' ) ) {
 
 				// Get image size after cropping.
 				$dims = image_resize_dimensions( $orig_w, $orig_h, $width, $height, $crop );
-				$dst_w = $dims[4];
-				$dst_h = $dims[5];
+				// False when no resize is needed or possible: the original or an error below, no size to read.
+				$dst_w = $dims ? $dims[4] : null;
+				$dst_h = $dims ? $dims[5] : null;
 
 				// Return the original image only if it exactly fits the needed measures.
 				if ( ! $dims && ( ( ( null === $height && $orig_w == $width ) xor ( null === $width && $orig_h == $height ) ) xor ( $height == $orig_h && $width == $orig_w ) ) ) {
@@ -145,9 +146,15 @@ if ( ! class_exists( 'Ocean_Extra_Resize' ) ) {
 
 						$editor = wp_get_image_editor( $img_path );
 
-						if ( is_wp_error( $editor ) || is_wp_error( $editor->resize( $width, $height, $crop ) ) ) {
+						if ( is_wp_error( $editor ) ) {
 							throw new Ocean_Extra_Exception('Unable to get WP_Image_Editor: ' .
 													$editor->get_error_message() . ' (is GD or ImageMagick installed?)');
+						}
+
+						// The error is what resize() returns: the editor has no get_error_message().
+						$resized = $editor->resize( $width, $height, $crop );
+						if ( is_wp_error( $resized ) ) {
+							throw new Ocean_Extra_Exception( 'Unable to resize image: ' . $resized->get_error_message() );
 						}
 
 						$resized_file = $editor->save();
@@ -156,7 +163,7 @@ if ( ! class_exists( 'Ocean_Extra_Resize' ) ) {
 							$resized_rel_path = str_replace( $upload_dir, '', $resized_file['path'] );
 							$img_url = $upload_url . $resized_rel_path;
 						} else {
-							throw new Ocean_Extra_Exception( 'Unable to save resized image file: ' . $editor->get_error_message() );
+							throw new Ocean_Extra_Exception( 'Unable to save resized image file: ' . $resized_file->get_error_message() );
 						}
 
 					}

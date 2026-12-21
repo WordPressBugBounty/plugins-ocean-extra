@@ -30,7 +30,7 @@ $ocean_adobe_fonts_settings = Ocean_Extra_New_Theme_Panel::get_adobe_fonts_setti
 					<label for="owp_adobe_fonts_integration_project_id"><?php esc_html_e( 'Project ID', 'oceanwp' ); ?></label>
 				</th>
 				<td>
-					<input type="text" name="owp_integrations[adobe_fonts_integration_project_id]" id="owp_adobe_fonts_integration_project_id" value="<?php echo $ocean_adobe_fonts_settings['adobe_fonts_integration_project_id']; ?>" />
+					<input type="text" name="owp_integrations[adobe_fonts_integration_project_id]" id="owp_adobe_fonts_integration_project_id" value="<?php echo esc_attr( $ocean_adobe_fonts_settings['adobe_fonts_integration_project_id'] ); ?>" />
 					<?php
 					$project_id_validate_result = OceanWP_Adobe_Font()->check_project_id();
 					?>

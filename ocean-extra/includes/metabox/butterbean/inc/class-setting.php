@@ -157,7 +157,10 @@ class ButterBean_Setting {
 		if ( isset( $_POST[ $this->get_field_name() ] ) )
 			$value = $_POST[ $this->get_field_name() ];
 
-		return $this->sanitize( $value );
+		// $_POST is slashed. Sanitize the real value, then slash it again for update_post_meta(),
+		// which unslashes. Since WordPress 7.2, wp_kses() keeps the backslashes of a slashed
+		// value inside attributes, so a link saved as href=\"#\" came out broken.
+		return wp_slash( $this->sanitize( wp_unslash( $value ) ) );
 	}
 
 	/**

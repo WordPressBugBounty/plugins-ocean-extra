@@ -107,7 +107,7 @@ if ( ! class_exists( 'Ocean_Extra_Contact_Info_Widget' ) ) {
 
 				echo '<ul class="contact-info-widget '. esc_attr( $style ) .'">';
 					if ( $text ) {
-						echo '<li class="text">'. do_shortcode( $text ) .'</li>';
+						echo '<li class="text">'. do_shortcode( function_exists( 'oe_widget_html_is_trusted' ) && oe_widget_html_is_trusted( $instance, 'text_unfiltered_html' ) ? $text : wp_kses_post( $text ) ) .'</li>';
 					}
 
 					// Determine link rel.
@@ -293,7 +293,10 @@ if ( ! class_exists( 'Ocean_Extra_Contact_Info_Widget' ) ) {
 			$instance                   = $old_instance;
 			$instance['title']          = ! empty( $new_instance['title'] ) ? strip_tags( $new_instance['title'] ) : '';
 			$instance['style']          = ! empty( $new_instance['style'] ) ? $new_instance['style'] : '';
-			$instance['text']           = ! empty( $new_instance['text'] ) ? $new_instance['text'] : '';
+			// Users without unfiltered_html (a multisite site admin, a WooCommerce Shop Manager) get kses,
+			// and widget() prints the text as saved only when its saver had unfiltered_html.
+			$unfiltered_html            = current_user_can( 'unfiltered_html' );
+			$instance['text']           = ! empty( $new_instance['text'] ) ? ( $unfiltered_html ? $new_instance['text'] : wp_kses_post( $new_instance['text'] ) ) : '';
 			$instance['target']         = ! empty( $new_instance['target'] ) ? $new_instance['target'] : '';
 			$instance['nofollow']       = ! empty( $new_instance['nofollow'] ) ? $new_instance['nofollow'] : '';
 			$instance['address_icon']   = ! empty( $new_instance['address_icon'] ) ? strip_tags( $new_instance['address_icon'] ) : '';
@@ -321,6 +324,8 @@ if ( ! class_exists( 'Ocean_Extra_Contact_Info_Widget' ) ) {
 			$instance['webtxt']         = ! empty( $new_instance['webtxt'] ) ? strip_tags( $new_instance['webtxt'] ) : '';
 			$instance['skype']          = ! empty( $new_instance['skype'] ) ? strip_tags( $new_instance['skype'] ) : '';
 			$instance['skypetxt']       = ! empty( $new_instance['skypetxt'] ) ? strip_tags( $new_instance['skypetxt'] ) : '';
+			// Whether the text was saved by a user with unfiltered_html (only true is trusted on output).
+			$instance['text_unfiltered_html'] = $unfiltered_html;
 			return $instance;
 		}
 

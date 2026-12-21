@@ -481,9 +481,10 @@ if ( ! function_exists( 'oceanwp_woo_cart_icon_shortcode' ) ) {
 		$count_color       = sanitize_hex_color( $settings['count_color'] );
 		$count_hover_color = sanitize_hex_color( $settings['count_hover_color'] );
 
-		// Return items if "hide if empty cart" is checked (for mobile).
+		// Return items if "hide if empty cart" is checked (for mobile). No cart (in a REST
+		// request, for example) counts as empty.
 		if ( true == $hide_if_empty
-			&& ! WC()->cart->cart_contents_count > 0 ) {
+			&& ( ! is_object( WC()->cart ) || ! WC()->cart->cart_contents_count > 0 ) ) {
 			return;
 		}
 

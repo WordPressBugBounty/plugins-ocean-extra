@@ -223,6 +223,10 @@ final class OE_Menu_Icons_Settings {
 	public static function _ajax_oe_menu_icons_update_settings() {
 		check_ajax_referer( self::UPDATE_KEY, self::UPDATE_KEY );
 
+		if ( ! current_user_can( 'edit_theme_options' ) ) {
+			wp_send_json_error();
+		}
+
 		if ( empty( $_POST['oe-icons']['settings'] ) ) {
 			wp_send_json_error();
 		}

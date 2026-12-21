@@ -1,6 +1,6 @@
 <?php
 /**
- * OceanWP Mautic Integration
+ * OceanWP Newsletter System: the newsletter sign-up of the setup wizard
  *
  * @package Ocean_Extra
  * @category Core
@@ -13,9 +13,9 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 /**
- * Ocean Extra Mautic Integration
+ * OceanWP Newsletter System
  */
-class Ocean_Extra_Mautic {
+class OceanWP_Newsletter_System {
 
     /**
      * Class instance.
@@ -26,10 +26,10 @@ class Ocean_Extra_Mautic {
     private static $_instance = null;
 
     /**
-     * Main Ocean_Extra_Mautic Instance
+     * Main OceanWP_Newsletter_System Instance
      *
      * @static
-     * @return Main Ocean_Extra_Mautic instance
+     * @return Main OceanWP_Newsletter_System instance
      */
     public static function instance() {
         if ( is_null( self::$_instance ) ) {
@@ -43,8 +43,8 @@ class Ocean_Extra_Mautic {
      */
     public function __construct() {
 
-        add_action('wp_ajax_oe_mautic_subscribe', [$this, 'ajax_subscribe']);
-        add_action('wp_ajax_nopriv_oe_mautic_subscribe', [$this, 'ajax_subscribe']);
+        add_action('wp_ajax_oe_newsletter_subscribe', [$this, 'ajax_subscribe']);
+        add_action('wp_ajax_nopriv_oe_newsletter_subscribe', [$this, 'ajax_subscribe']);
     }
 
     /**
@@ -66,7 +66,7 @@ class Ocean_Extra_Mautic {
             wp_send_json_error('Invalid email address.');
         }
 
-        $result = $this->subscribe_to_mautic($email, $user_type);
+        $result = $this->subscribe($email, $user_type);
 
         if ($result === true) {
 
@@ -77,25 +77,15 @@ class Ocean_Extra_Mautic {
     }
 
     /**
-     * Send data to Mautic
+     * Send the email to OceanWP's sign-up service, which adds it to the mailing list.
      */
-    private function subscribe_to_mautic($email, $user_type) {
+    private function subscribe($email, $user_type) {
 
-        $mautic_base_url = 'http://mautic.oceanwp.org';
-
-        $forms = [
-            'free' => 12,
-            'pro'  => 13
-        ];
-
-        $form_id = isset($forms[$user_type]) ? $forms[$user_type] : $forms['free'];
-
-        $submit_url = "{$mautic_base_url}/form/submit";
+        $submit_url = 'https://subscribe.oceanwp.org/';
 
         $body = [
-            "mauticform[email]"  => $email,
-            "mauticform[formId]" => $form_id,
-            "mauticform[return]" => '',
+            'email'  => $email,
+            'source' => 'pro' === $user_type ? 'wizard-pro' : 'wizard-free',
         ];
 
         $response = wp_remote_post($submit_url, [
@@ -124,4 +114,4 @@ class Ocean_Extra_Mautic {
 /**
  * Initialize
  */
-return Ocean_Extra_Mautic::instance();
+return OceanWP_Newsletter_System::instance();

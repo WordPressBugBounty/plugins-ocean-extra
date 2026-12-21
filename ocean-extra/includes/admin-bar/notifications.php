@@ -78,7 +78,7 @@ class Ocean_Notifications {
 	public function validate( $notifications ) {
 		$data = array();
 
-		if ( ! is_array( $notifications ) || empty( $notifications || empty( $notifications['notifications'] ) ) ) {
+		if ( ! is_array( $notifications ) || empty( $notifications['notifications'] ) || ! is_array( $notifications['notifications'] ) ) {
 			return $data;
 		}
 
@@ -226,7 +226,7 @@ class Ocean_Notifications {
 				$buttons_html .= sprintf(
 					'<a href="%1$s" class="button button-%2$s"%3$s>%4$s</a>',
 					! empty( $notification['button_1_data']['url'] ) ? esc_url( $notification['button_1_data']['url'] ) : '',
-					$notification['button_1_data']['primary'] === 'yes' ? 'primary' : 'secondary',
+					isset( $notification['button_1_data']['primary'] ) && 'yes' === $notification['button_1_data']['primary'] ? 'primary' : 'secondary',
 					! empty( $notification['button_1_data']['target'] ) && $notification['button_1_data']['target'] === '_blank' ? ' target="_blank" rel="noopener noreferrer"' : '',
 					! empty( $notification['button_1_data']['title'] ) ? sanitize_text_field( $notification['button_1_data']['title'] ) : ''
 				);
@@ -236,7 +236,7 @@ class Ocean_Notifications {
 				$buttons_html .= sprintf(
 					'<a href="%1$s" class="button button-%2$s"%3$s>%4$s</a>',
 					! empty( $notification['button_2_data']['url'] ) ? esc_url( $notification['button_2_data']['url'] ) : '',
-					$notification['button_2_data']['primary'] === 'yes' ? 'primary' : 'secondary',
+					isset( $notification['button_2_data']['primary'] ) && 'yes' === $notification['button_2_data']['primary'] ? 'primary' : 'secondary',
 					! empty( $notification['button_2_data']['target'] ) && $notification['button_2_data']['target'] === '_blank' ? ' target="_blank" rel="noopener noreferrer"' : '',
 					! empty( $notification['button_2_data']['title'] ) ? sanitize_text_field( $notification['button_2_data']['title'] ) : ''
 				);
@@ -302,6 +302,10 @@ class Ocean_Notifications {
 	 */
 	public function block() {
 		check_ajax_referer( 'ocean-notifications-admin', 'nonce' );
+
+		if ( ! current_user_can( 'manage_options' ) ) {
+			wp_send_json_error();
+		}
 
 		if ( empty( $_POST['id'] ) ) {
 			wp_send_json_error();

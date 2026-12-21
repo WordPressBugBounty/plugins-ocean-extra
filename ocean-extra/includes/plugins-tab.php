@@ -134,7 +134,7 @@ class OceanWP_Plugins_Tab {
 		include_once ABSPATH . 'wp-admin/includes/class-wp-upgrader.php';
 		include_once ABSPATH . 'wp-admin/includes/plugin-install.php';
 
-		$slug = sanitize_text_field( $_POST['slug'] );
+		$slug = isset( $_POST['slug'] ) ? sanitize_text_field( $_POST['slug'] ) : '';
 		$api  = plugins_api(
 			'plugin_information',
 			array(
@@ -149,12 +149,22 @@ class OceanWP_Plugins_Tab {
 			wp_send_json_error( $api->get_error_message() );
 		}
 
-		$skin     = new Automatic_Upgrader_Skin();
+		// Collects the errors of a failed download or unzip, which install() does not return.
+		$skin     = new WP_Ajax_Upgrader_Skin();
 		$upgrader = new Plugin_Upgrader( $skin );
 		$result   = $upgrader->install( $api->download_link );
 
 		if ( is_wp_error( $result ) ) {
 			wp_send_json_error( $result->get_error_message() );
+		}
+
+		if ( $skin->get_errors()->has_errors() ) {
+			wp_send_json_error( $skin->get_error_messages() );
+		}
+
+		// No error reported, but nothing installed either (for example, no access to the files).
+		if ( true !== $result ) {
+			wp_send_json_error( __( 'The plugin could not be installed.', 'ocean-extra' ) );
 		}
 
 		wp_send_json_success();
@@ -169,7 +179,7 @@ class OceanWP_Plugins_Tab {
 			wp_send_json_error( __( 'You do not have sufficient permissions to activate plugins.', 'ocean-extra' ) );
 		}
 
-		$slug        = sanitize_text_field( $_POST['slug'] );
+		$slug        = isset( $_POST['slug'] ) ? sanitize_text_field( $_POST['slug'] ) : '';
 		$plugin_file = $this->get_plugin_file_path( $slug );
 
 		if ( ! $plugin_file || ! file_exists( WP_PLUGIN_DIR . '/' . $plugin_file ) ) {
@@ -192,10 +202,16 @@ class OceanWP_Plugins_Tab {
 	 * @return string|false The plugin file path or false if not found.
 	 */
 	private function get_plugin_file_path( $slug ) {
+		// An empty slug would match the "/" of the first plugin in the list.
+		if ( '' === $slug ) {
+			return false;
+		}
+
 		$plugins = get_plugins();
 
 		foreach ( $plugins as $plugin_file => $plugin_data ) {
-			if ( strpos( $plugin_file, $slug . '/' ) !== false || strpos( $plugin_file, $slug . '.php' ) !== false ) {
+			// The plugin's own folder, or a single-file plugin, not a folder or file that only ends with the slug.
+			if ( 0 === strpos( $plugin_file, $slug . '/' ) || ( false === strpos( $plugin_file, '/' ) && $slug . '.php' === $plugin_file ) ) {
 				return $plugin_file;
 			}
 		}

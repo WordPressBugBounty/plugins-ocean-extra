@@ -311,6 +311,11 @@ class OE_Onboarding_Rest_Controller extends WP_REST_Controller {
         $params = $request->get_json_params();
         $cleanup_options = isset($params['resetOptions']) ? $params['resetOptions'] : [];
 
+        // in_array() below needs a list: a string or number would be a fatal TypeError.
+        if (! is_array($cleanup_options)) {
+            return new WP_REST_Response(['error' => __( 'Reset options must be a list', 'ocean-extra' )], 400);
+        }
+
         if (in_array('pages', $cleanup_options)) {
             $this->delete_pages();
         }

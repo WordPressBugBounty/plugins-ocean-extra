@@ -1,68 +1,101 @@
 == Changelog ==
 
+= 2.7.0 - DEC 21 2026 =
+- Added: Compatibility: WordPress 7.2 version.
+- Added: Compatibility: WPML: All OceanWP page and post settings are copied to new translations.
+- Added: Developers: Filter: 'ocean_custom_js_capability' to change the capability needed to edit the Custom JavaScript.
+- Added: Developers: Filter: 'ocean_preloader_svg_allowed_html' to change the tags and attributes kept in the preloader SVG icon.
+- Added: Developers: Filter: 'oe_theme_panel_allowed_option_names' to change the options an OceanWP Panel save can write.
+- Added: Developers: Filter: 'ocean_extra_trust_legacy_widget_html' to choose whether About Me and Contact Info texts saved before this update print as saved.
+- Improved: Setup Wizard: Required Plugins: A template whose Pro plugins are not installed explains that it imports without them, with a confirmation card before the import.
+- Improved: Setup Wizard: Required Plugins: The summary follows the ticked plugins and the installs, and counts the plugins to activate.
+- Improved: Setup Wizard: Recommended Plugins: Active plugins move to their own "Already active" column, like on Required Plugins.
+- Improved: Setup Wizard: Newsletter: Sign-ups go to the OceanWP Newsletter System.
+- Improved: Setup Wizard and Install Demos: The block editor scripts no longer load on every admin screen.
+- Improved: Preloader: The SVG icon is read from the site's files instead of being downloaded on every page load, and only when the SVG icon type is selected.
+- Improved: Preloader: SVG icon handling.
+- Improved: Widgets: Instagram: A failed request is cached like the images, so pages no longer contact Instagram on every view.
+- Improved: Widgets: Instagram: Description output handling.
+- Improved: Widgets: About Me and Contact Info: Text handling for users who cannot add unfiltered HTML.
+- Improved: Widgets: Mailchimp: Request handling.
+- Improved: Customizer: Custom JavaScript: Editing needs the same permission as adding unfiltered HTML.
+- Improved: OceanWP Panel: Settings save handling.
+- Improved: OceanWP Panel: Integrations: Adobe Fonts: Project ID output handling.
+- Improved: Admin: Notifications, Menu Icons settings and Page Settings: Request handling.
+- Improved: Admin: Install Demos and plugin installer: Request handling.
+- Updated: Compatibility: WordPress 7.2 version.
+- Fixed: Widgets: Custom Menu: Link colors were overridden by the OceanWP 4.2+ sidebar link color. Colors saved before 2.7.0 apply once the widget is saved again.
+- Fixed: Page Settings: Menu Typography: Tablet and mobile settings were not applied. Sizes saved before 2.7.0 apply once the page is saved again.
+- Fixed: Page Settings: Menu Typography: The settings did not apply to the mobile menu button with OceanWP's Accessibility Mode. Pages saved before 2.7.0 get it once they are saved again.
+- Fixed: Page Settings: Menu Typography: Font size, line height and letter spacing lost their decimals, and the classic editor did not save a size typed with its unit (14px, 1.2em).
+- Fixed: Page Settings: Menu Typography: A % unit for the font size, line height or letter spacing was not saved.
+- Fixed: Page Settings: Links saved from the classic editor broke on WordPress 7.2.
+- Fixed: Setup Wizard: Reloading the page sent the wizard back to its first step.
+- Fixed: Setup Wizard: Templates: "Import Template" broke onto two lines in the five-column layout.
+- Fixed: Setup Wizard: Required Plugins: Summary plurals ("1 needs Pro", "4 need Pro").
+- Fixed: Setup Wizard: Import: The front page was set to a missing page when the template had no page with its home title.
+- Fixed: Appearance > Widgets: JavaScript console error "Store core/interface is already registered" with Ocean Extra active.
+- Fixed: Plugins tab: A plugin that failed to download or unzip showed as installed instead of showing the error.
+- Fixed: Plugins tab: Activating a plugin could turn on another plugin whose folder or file name ends with the same name.
+- Fixed: Plugins tab: A request without a plugin activated the first plugin in the list.
+- Fixed: Preloader: Visitors without JavaScript saw the loading screen forever instead of the page.
+- Fixed: Adobe Fonts: A project ID was shown as valid, with no fonts, when Adobe's answer was not a font kit.
+- Fixed: PHP: Fatal error: ...ocean-extra.php on line 444: The Customizer did not open when another plugin removed the Additional CSS control.
+- Fixed: PHP: Fatal error: ...includes/image-resizer.php on line 150: On the blog and related posts when a custom image size could not be resized.
+- Fixed: PHP: Fatal error: ...includes/image-resizer.php on line 159: On the blog and related posts when a resized image could not be saved.
+- Fixed: PHP: Fatal error: ...includes/post-settings/post-settings.php on line 225: For admins, when another plugin registers a post type that gets the OceanWP settings without any editor features.
+- Fixed: PHP: Fatal error: ...includes/widgets/instagram.php on line 360: When the Instagram widget's "Number Images To Show" field was empty.
+- Fixed: PHP: Fatal error: ...includes/widgets/mailchimp.php on line 45: When a Mailchimp widget request sent the email as a list.
+- Fixed: PHP: Fatal error: ...includes/onboarding/class/rest.php on line 314: When the Setup Wizard's reset request received its options in the wrong format.
+- Fixed: PHP: Warning: ...ocean-extra.php on line 844: For widget links with an unknown "nofollow" value.
+- Fixed: PHP: Warning: ...includes/widgets/facebook.php on line 68: When the Facebook widget was shown without its page settings.
+- Fixed: PHP: Warning: ...includes/widgets/facebook.php on line 81: When the Facebook widget was shown without a title.
+- Fixed: PHP: Warning: ...includes/widgets/facebook.php on line 154: When the Facebook widget was saved with "Show Stream" unticked.
+- Fixed: PHP: Warning: ...includes/widgets/facebook.php on line 155: When the Facebook widget was saved with "Show Border" unticked.
+- Fixed: PHP: Warning: ...includes/widgets/facebook.php on line 157: When the Facebook widget was saved with "Show Wall" unticked.
+- Fixed: PHP: Warning: ...includes/widgets/about-me.php on line 443: In the About Me widget settings when no social profile list had been saved.
+- Fixed: PHP: Warning: ...includes/widgets/social.php on line 537: In the Social widget settings when no social profile list had been saved.
+- Fixed: PHP: Warning: ...includes/widgets/social-share.php on line 414: When the Social Share widget was shown outside a widget area with colors set.
+- Fixed: PHP: Warning: ...includes/widgets/instagram.php on line 498: On every page with the Instagram widget, now that Instagram no longer serves the data the widget reads.
+- Fixed: PHP: Warning: ...includes/image-resizer.php on line 121: When a custom image width was the image's own, or bigger than the image without crop.
+- Fixed: PHP: Warning: ...includes/image-resizer.php on line 122: When a custom image height was the image's own, or bigger than the image without crop.
+- Fixed: PHP: Warning: ...includes/post-settings/apply-settings.php on line 427: On pages whose retina logo image (Page Settings) had been deleted.
+- Fixed: PHP: Warning: ...includes/shortcodes/shortcodes.php on line 486: From the cart icon shortcode with "Hide if empty" where WooCommerce has no cart, such as in REST requests.
+- Fixed: PHP: Warning: ...includes/menu-icons/includes/meta.php on line 72: On the front end when a menu item had an unknown icon position saved.
+- Fixed: PHP: Warning: ...includes/preloader/helper.php on line 51: When the saved preloader icon was not in the icon list.
+- Fixed: PHP: Warning: ...includes/preloader/preloader.php on line 172: On every page when the uploaded preloader SVG icon had been deleted.
+- Fixed: PHP: Warning: ...includes/admin-bar/notifications.php on line 87: In the admin when the notifications feed had no list of notifications.
+- Fixed: PHP: Warning: ...includes/admin-bar/notifications.php on line 229: When a notification's first button had no primary setting.
+- Fixed: PHP: Warning: ...includes/admin-bar/notifications.php on line 239: When a notification's second button had no primary setting.
+- Fixed: PHP: Warning: ...includes/adobe-font.php on line 162: When Adobe's answer to a project ID was not a font kit.
+- Fixed: PHP: Warning: ...includes/adobe-font.php on line 164: When Adobe's answer to a project ID had no font list.
+- Fixed: PHP: Warning: ...includes/plugins-tab.php on line 137: When a Plugins tab install request had no plugin.
+- Fixed: PHP: Warning: ...includes/plugins-tab.php on line 172: When a Plugins tab activate request had no plugin.
+- Fixed: PHP: Warning: ...includes/onboarding/class/import-data.php on line 423: When the Setup Wizard's import request had no import status.
+- Fixed: PHP: Warning: ...includes/onboarding/class/import-data.php on line 505: When the Setup Wizard imported a template with no page with its home title.
+- Fixed: PHP: Warning: ...includes/onboarding/class/importer/theme-settings.php on line 49: When the Setup Wizard imported a theme settings file without settings.
+- Fixed: PHP: Warning: ...includes/themepanel/theme-panel.php on line 126: When an OceanWP Panel Customizer settings save request had no verification code.
+- Fixed: PHP: Warning: ...includes/themepanel/theme-panel.php on line 167: When an OceanWP Panel settings save request had no verification code.
+- Fixed: PHP: Warning: ...includes/themepanel/theme-panel.php on line 198: When an OceanWP Panel Integrations save request had no verification code.
+- Fixed: PHP: Warning: ...includes/themepanel/theme-panel.php on line 258: When an OceanWP Panel single option save request had no verification code.
+- Fixed: PHP: Warning: ...includes/themepanel/theme-panel.php on line 295: When an OceanWP Panel Customizer reset request had no verification code.
+- Fixed: PHP: Warning: ...includes/themepanel/theme-panel.php on line 313: When an OceanWP Panel Customizer export request had no verification code.
+- Fixed: PHP: Warning: ...includes/themepanel/theme-panel.php on line 351: When an OceanWP Panel child theme install request had no verification code.
+- Fixed: PHP: Warning: ...includes/themepanel/theme-panel.php on line 386: When an OceanWP Panel Customizer import request had no verification code.
+- Fixed: PHP: Warning: ...includes/panel/demos.php on line 976: When an Install Demos demo data request had no verification code.
+- Fixed: PHP: Warning: ...includes/panel/demos.php on line 1248: When an Install Demos content import request had no verification code.
+- Fixed: PHP: Warning: ...includes/panel/demos.php on line 1297: When an Install Demos Customizer settings import request had no verification code.
+- Fixed: PHP: Warning: ...includes/panel/demos.php on line 1337: When an Install Demos widgets import request had no verification code.
+- Fixed: PHP: Warning: ...includes/panel/demos.php on line 1377: When an Install Demos forms import request had no verification code.
+- Fixed: PHP: Warning: ...includes/panel/demos.php on line 1417: When an Install Demos final import request had no verification code.
+- Fixed: PHP: Warning: ...includes/panel/assets/class-plugin-installer.php on line 276: When a plugin install request had no verification code.
+- Fixed: PHP: Warning: ...includes/panel/assets/class-plugin-installer.php on line 277: When a plugin install request had no plugin.
+- Fixed: PHP: Warning: ...includes/panel/assets/class-plugin-installer.php on line 343: When a plugin activation request had no verification code.
+- Fixed: PHP: Warning: ...includes/panel/assets/class-plugin-installer.php on line 344: When a plugin activation request had no plugin.
+- Fixed: PHP: Warning: ...includes/panel/assets/class-plugin-installer.php on line 411: When a Pro plugin activation request had no verification code.
+- Fixed: PHP: Warning: ...includes/panel/assets/class-plugin-installer.php on line 412: When a Pro plugin activation request had no plugin.
+- Fixed: PHP: Deprecated: ...ocean-extra.php on line 388: When a LearnDash post type had no supported features.
+- Fixed: PHP: Deprecated: ...includes/onboarding/class/child-theme.php on line 207: When the Setup Wizard created the child theme on a site without an allowed themes list.
+
 = 2.6.5 - NOV 25 2026 =
-- Added: Setup Wizard: Main Toolbar: Tooltips and accessible labels for 'Sync', 'Dark/Light mode', and 'Exit/Close'.
-- Improved: Setup Wizard: Templates Gallery: Templates display in 5 columns from 1800px width for a compact preview.
-- Improved: Setup Wizard: Dark Mode: New color palette for a more comfortable, cohesive design.
-- Improved: Setup Wizard: Individual plugin cards for a compact and consistent design.
-- Improved: Setup Wizard: Individual plugin cards conditional order logic for a compact and consistent layout.
-- Fixed: Setup Wizard: Required Plugins screen: Summary separator broken HTML encoding.
-- Fixed: OceanWP Panel: System Info: Broken logic returns incorrect results for 'SoapClient', 'DOMDocument', and 'GZip' options.
-
-= 2.6.4 - NOV 20 2026 =
-- Improved: Setup Wizard: Layout, style, and descriptions for a smoother UX.
-- Fixed: Setup Wizard: Using 'Exit to WP dashboard' option on first screen displays a blank screen in the Wizard and doesn't redirect to the WordPress dashboard.
-- Fixed: Setup Wizard: The modal window on the templates selection screen reappears during the same session even after being dismissed.
-- Fixed: Security: Potential vulnerability patched. Wordfence report from November 14, 2026.
-
-= 2.6.3 - OCT 13 2026 =
-- Updated: Freemius SDK to its latest version.
-
-= 2.6.2 - SEP 21 2026 =
-- Improved: Metabox Settings: Access control consistency for all Shortcode options.
-- Improved: Menu Icons: Icon selector loading and rendering performance.
-- Improved: Standardized file access checks across plugin files.
-
-= 2.6.1 - SEP 10 2026 =
-- Fixed: Potential vulnerability patched. Report by Wordfence from September 8, 2026.
-
-= 2.6.0 - SEP 8 2026 =
-- Added: Shortcode: Current User: Support for 'first_name', 'last_name', and 'nickname' display options.
-- Improved: Shortcode: Current User: Data handling and output processing.
-- Improved: Shortcode: Woo Cart: Custom color value validation.
-- Improved: Shortcode: Breadcrumbs: Custom color value validation.
-- Improved: Shortcode: Free Shipping Left: AJAX cart refresh handling.
-- Improved: My Library: Nested shortcode rendering stability.
-- Fixed: Potential vulnerability patched. Report by Wordfence from September 3, 2026.
-
-= 2.5.9 - AUG 18 2026 =
-- Added: Compatibility: WordPress 7.1.
-- Improved: Customizer: Panels and options rendering logic for improved Customizer speed.
-- Improved: Minified CSS files: Encoding changed from 'UTF-8 with BOM' to 'UTF-8' to avoid issues with CSS file combination features delivered by optimization plugins.
-- Improved: Opengraph: Logic to avoid empty 'og:url' tag generation.
-- Improved: Opengraph: Logic to avoid returning WP errors as 'og:url' tag.
-
-= 2.5.8 - JUL 28 2026 =
-- Added: Gutenberg Block Editor: Posts & Pages: Editor Style: Front-End Style in Editor option: Display website's front-end style (typography, colors, etc.) inside the editor.
-
-= 2.5.7 - JUN 29 2026 =
-- Added: Customizer: Icon for the new OceanWP 'Accessibility - A11Y' panel. Requires latest OceanWP 4.2.0 version.
-- Improved: Widgets: Flickr: Script handling when widget not in use.
-
-= 2.5.6 - MAY 20 2026 =
-- Updated: Compatibility: WordPress version number.
-
-= 2.5.5 - MAR 31 2026 =
-- Updated: Setup Wizard: Optional newsletter integration provider changed in favor of a self-hosted solution. Remains strictly opt-in.
-- Fixed: Hooks: Hook condition on product category pages. Also relates to the exact same problem in Ocean Hooks plugin.
-- Fixed: Error 'The editor has encountered an unexpected error' in Customizer > Widgets after importing demos that contain classic widgets.
-
-= 2.5.4 - MAR 9 2026 =
-- Fixed: Potential vulnerability patched: Report by Patchstack from FEB 16th 2026 / patch verification from MAR 4th 2026. Shoutout and a thanks to the Patchstack team for patch test and confirmation.
-
-= 2.5.3 - FEB 16 2026 =
-- Improved: Demo Import: Dynamic menu location assignment after import.
-- Improved: Demo Import: Conditional step validation of the import workflow.
-
-= 2.5.2 - NOV 24 2025 =
-All previous changelogs available at: https://docs.oceanwp.org/article/654-ocean-extra-changelog
+- All previous changelogs available at: https://docs.oceanwp.org/article/654-ocean-extra-changelog

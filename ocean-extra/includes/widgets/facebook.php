@@ -65,7 +65,7 @@ if ( ! class_exists( 'Ocean_Extra_Facebook_Widget' ) ) {
 			$widget_name    = isset( $args['widget_name'] ) ? $args['widget_name'] : '';
 
 
-			$link_args_instance = $instance['like_args'] ? $instance['like_args'] : '';
+			$link_args_instance = ! empty( $instance['like_args'] ) ? $instance['like_args'] : '';
 			$like_args = $this->normalize_facebook_args( $link_args_instance );
 
 			if ( empty( $like_args['href'] ) || ! $this->is_valid_facebook_url( $like_args['href'] ) ) {
@@ -78,7 +78,7 @@ if ( ! class_exists( 'Ocean_Extra_Facebook_Widget' ) ) {
 				return;
 			}
 
-			$title    = apply_filters( 'widget_title', $instance['title'] );
+			$title    = apply_filters( 'widget_title', isset( $instance['title'] ) ? $instance['title'] : '' );
 			$page_url = set_url_scheme( $like_args['href'], 'https' );
 
 			$like_args['show_faces']  = (bool) $like_args['show_faces'] ? 'true' : 'false';
@@ -144,17 +144,17 @@ if ( ! class_exists( 'Ocean_Extra_Facebook_Widget' ) ) {
 				return $new_instance;
 			}
 
-			// Set up widget values
+			// Set up widget values. Unticked checkboxes are not posted at all.
 			$instance['like_args'] = array(
 				'href'        => trim( strip_tags( stripslashes( $new_instance['href'] ) ) ),
 				'width'       => (int) $new_instance['width'],
 				'height'      => (int) $new_instance['height'],
 				'colorscheme' => $new_instance['colorscheme'] ? $new_instance['colorscheme'] : '',
 				'show_faces'  => isset( $new_instance['show_faces'] ) ? (bool) $new_instance['show_faces'] : false,
-				'stream'      => $new_instance['stream'] ? (bool) $new_instance['stream'] : '',
-				'show_border' => $new_instance['show_border'] ? (bool) $new_instance['show_border'] : null,
+				'stream'      => ! empty( $new_instance['stream'] ) ? (bool) $new_instance['stream'] : '',
+				'show_border' => ! empty( $new_instance['show_border'] ) ? (bool) $new_instance['show_border'] : null,
 				'header'      => false, // The header just displays "Find us on Facebook"; it's redundant with the title
-				'force_wall'  => $new_instance['force_wall'] ? (bool) $new_instance['force_wall'] : null,
+				'force_wall'  => ! empty( $new_instance['force_wall'] ) ? (bool) $new_instance['force_wall'] : null,
 			);
 
 			$instance['like_args'] = $this->normalize_facebook_args( $instance['like_args'] );

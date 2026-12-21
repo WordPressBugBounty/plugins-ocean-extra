@@ -267,7 +267,7 @@ if ( ! class_exists( 'Ocean_Extra_About_Me_Widget' ) ) {
 				// Display the text.
 				if ( $text ) :
 					?>
-					<div class="oceanwp-about-me-text clr"><?php echo do_shortcode( $text ); ?></div>
+					<div class="oceanwp-about-me-text clr"><?php echo do_shortcode( function_exists( 'oe_widget_html_is_trusted' ) && oe_widget_html_is_trusted( $instance, 'text_unfiltered_html' ) ? $text : wp_kses_post( $text ) ); ?></div>
 					<?php
 				endif;
 
@@ -337,11 +337,16 @@ if ( ! class_exists( 'Ocean_Extra_About_Me_Widget' ) ) {
 			$instance['title']           = strip_tags( $new_instance['title'] );
 			$instance['avatar']          = strip_tags( $new_instance['avatar'] );
 			$instance['name']            = strip_tags( $new_instance['name'] );
-			$instance['text']            = $new_instance['text'];
+			// Users without unfiltered_html (a multisite site admin, a WooCommerce Shop Manager) get kses,
+			// and widget() prints the text as saved only when its saver had unfiltered_html.
+			$unfiltered_html             = current_user_can( 'unfiltered_html' );
+			$instance['text']            = $unfiltered_html ? $new_instance['text'] : wp_kses_post( $new_instance['text'] );
 			$instance['social_style']    = strip_tags( $new_instance['social_style'] );
 			$instance['target']          = strip_tags( $new_instance['target'] );
 			$instance['nofollow']        = strip_tags( $new_instance['nofollow'] );
 			$instance['social_services'] = $new_instance['social_services'];
+			// Whether the text was saved by a user with unfiltered_html (only true is trusted on output).
+			$instance['text_unfiltered_html'] = $unfiltered_html;
 			return $instance;
 		}
 
@@ -437,7 +442,7 @@ if ( ! class_exists( 'Ocean_Extra_About_Me_Widget' ) ) {
 				$social_services_array = $this->social_services_array;
 
 				// Get current services display.
-				$display_services = isset( $instance['social_services'] ) ? $instance['social_services'] : '';
+				$display_services = isset( $instance['social_services'] ) && is_array( $instance['social_services'] ) ? $instance['social_services'] : array();
 
 				// Loop through social services to display inputs.
 				foreach ( $display_services as $key => $val ) {

@@ -48,7 +48,8 @@ function oe_preloader_icon( $icon = '' ) {
 
 	$icon_array = oe_preloader_icon_list();
 
-	$content = $icon_array[$icon];
+	// An icon that is not in the list (removed by a filter, or an old value) has no markup.
+	$content = isset( $icon_array[ $icon ] ) ? $icon_array[ $icon ] : null;
 	$content = apply_filters( 'ocean_preloader_icon_html', $content );
 
 	return $content;

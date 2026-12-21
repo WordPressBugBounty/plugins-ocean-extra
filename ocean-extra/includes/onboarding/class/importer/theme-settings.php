@@ -46,7 +46,7 @@ if ( ! class_exists( 'Ocean_Settings_Importer' ) ) {
             }
 
             // Import the settings data
-            return $this->import_data( $data['mods'] );
+            return $this->import_data( isset( $data['mods'] ) ? $data['mods'] : array() );
         }
 
         /**

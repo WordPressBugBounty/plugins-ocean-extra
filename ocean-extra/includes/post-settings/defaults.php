@@ -312,7 +312,7 @@ function ocean_post_setting_data() {
 			'rest'   => true,
 			'subType' => '',
 			'value' => 0,
-			'sanitize' => 'ops_sanitize_absint',
+			'sanitize' => 'ops_sanitize_css_length',
 		),
 		'ocean_menu_typo_font_size_tablet' => array(
 			'type'   => 'number',
@@ -320,7 +320,7 @@ function ocean_post_setting_data() {
 			'rest'   => true,
 			'subType' => '',
 			'value' => 0,
-			'sanitize' => 'ops_sanitize_absint',
+			'sanitize' => 'ops_sanitize_css_length',
 		),
 		'ocean_menu_typo_font_size_mobile' => array(
 			'type'   => 'number',
@@ -328,7 +328,7 @@ function ocean_post_setting_data() {
 			'rest'   => true,
 			'subType' => '',
 			'value' => 0,
-			'sanitize' => 'ops_sanitize_absint',
+			'sanitize' => 'ops_sanitize_css_length',
 		),
 		'ocean_menu_typo_font_size_unit' => array(
 			'type'   => 'string',
@@ -336,7 +336,7 @@ function ocean_post_setting_data() {
 			'rest'   => true,
 			'subType' => '',
 			'value' => 'px',
-			'sanitize' => 'sanitize_key',
+			'sanitize' => 'ops_sanitize_css_unit',
 		),
 		'ocean_menu_typo_font_weight' => array(
 			'type'   => 'string',
@@ -392,7 +392,7 @@ function ocean_post_setting_data() {
 			'rest'   => true,
 			'subType' => '',
 			'value' => 0,
-			'sanitize' => 'ops_sanitize_absint',
+			'sanitize' => 'ops_sanitize_css_length',
 		),
 		'ocean_menu_typo_line_height_tablet' => array(
 			'type'   => 'number',
@@ -400,7 +400,7 @@ function ocean_post_setting_data() {
 			'rest'   => true,
 			'subType' => '',
 			'value' => 0,
-			'sanitize' => 'ops_sanitize_absint',
+			'sanitize' => 'ops_sanitize_css_length',
 		),
 		'ocean_menu_typo_line_height_mobile' => array(
 			'type'   => 'number',
@@ -408,7 +408,7 @@ function ocean_post_setting_data() {
 			'rest'   => true,
 			'subType' => '',
 			'value' => 0,
-			'sanitize' => 'ops_sanitize_absint',
+			'sanitize' => 'ops_sanitize_css_length',
 		),
 		'ocean_menu_typo_line_height_unit' => array(
 			'type'   => 'string',
@@ -416,7 +416,7 @@ function ocean_post_setting_data() {
 			'rest'   => true,
 			'subType' => '',
 			'value' => '',
-			'sanitize' => 'sanitize_key',
+			'sanitize' => 'ops_sanitize_css_unit',
 		),
 		'ocean_menu_typo_spacing' => array(
 			'type'   => 'number',
@@ -424,7 +424,7 @@ function ocean_post_setting_data() {
 			'rest'   => true,
 			'subType' => '',
 			'value' => 0,
-			'sanitize' => 'ops_sanitize_absint',
+			'sanitize' => 'ops_sanitize_css_length',
 		),
 		'ocean_menu_typo_spacing_tablet' => array(
 			'type'   => 'number',
@@ -432,7 +432,7 @@ function ocean_post_setting_data() {
 			'rest'   => true,
 			'subType' => '',
 			'value' => 0,
-			'sanitize' => 'ops_sanitize_absint',
+			'sanitize' => 'ops_sanitize_css_length',
 		),
 		'ocean_menu_typo_spacing_mobile' => array(
 			'type'   => 'number',
@@ -440,7 +440,7 @@ function ocean_post_setting_data() {
 			'rest'   => true,
 			'subType' => '',
 			'value' => 0,
-			'sanitize' => 'ops_sanitize_absint',
+			'sanitize' => 'ops_sanitize_css_length',
 		),
 		'ocean_menu_typo_spacing_unit' => array(
 			'type'   => 'string',
@@ -448,7 +448,7 @@ function ocean_post_setting_data() {
 			'rest'   => true,
 			'subType' => '',
 			'value' => '',
-			'sanitize' => 'sanitize_key',
+			'sanitize' => 'ops_sanitize_css_unit',
 		),
 		'ocean_menu_link_color' => array(
 			'type'   => 'string',

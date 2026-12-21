@@ -531,7 +531,7 @@ if ( ! class_exists( 'Ocean_Extra_Social_Widget' ) ) {
 				$social_services_array = $this->social_services_array;
 
 				// Get current services display.
-				$display_services = isset ( $instance['social_services'] ) ? $instance['social_services']: '';
+				$display_services = isset( $instance['social_services'] ) && is_array( $instance['social_services'] ) ? $instance['social_services'] : array();
 
 				// Loop through social services to display inputs.
 				foreach( $display_services as $key => $val ) {

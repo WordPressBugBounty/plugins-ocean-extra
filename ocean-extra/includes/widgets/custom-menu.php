@@ -58,6 +58,12 @@ if ( ! class_exists( 'Ocean_Extra_Custom_Menu_Widget' ) ) {
 				return;
 			}
 
+			// Widgets saved with Ocean Extra 2.7.0 or later start their link rules with .oceanwp-custom-menu, which
+			// outweighs the theme's sidebar link rule (.sidebar-container.widget-area a, OceanWP 4.2+), so their
+			// colors win. Widgets saved before keep the old, weaker rule, so a site looks the same after the update
+			// until the widget is saved again.
+			$link_scope = ! empty( $instance['override_sidebar_links'] ) ? '.oceanwp-custom-menu.' : '.';
+
 			// Before widget WP hook
 			echo $args['before_widget'];
 
@@ -79,7 +85,7 @@ if ( ! class_exists( 'Ocean_Extra_Custom_Menu_Widget' ) ) {
 						|| $letter_spacing && '0.6' != $letter_spacing
 						|| $text_transform && 'default' != $text_transform ) {
 
-						echo '.' . esc_attr( $this->id ) . ' > ul > li > a, .custom-menu-widget .' . esc_attr( $this->id ) . ' .dropdown-menu .sub-menu li a.menu-link{';
+						echo $link_scope . esc_attr( $this->id ) . ' > ul > li > a, .custom-menu-widget .' . esc_attr( $this->id ) . ' .dropdown-menu .sub-menu li a.menu-link{';
 							if ( $nav_padding && '8px 0' != $nav_padding ) {
 								echo 'padding:' . esc_attr( $nav_padding ) . ';';
 							}
@@ -112,7 +118,7 @@ if ( ! class_exists( 'Ocean_Extra_Custom_Menu_Widget' ) ) {
 					}
 
 					if ( $nav_link_hover_color && '#333' != $nav_link_hover_color ) {
-						echo '.' . esc_attr( $this->id ) . ' > ul > li > a:hover, .custom-menu-widget .' . esc_attr( $this->id ) . ' .dropdown-menu .sub-menu li a.menu-link:hover{';
+						echo $link_scope . esc_attr( $this->id ) . ' > ul > li > a:hover, .custom-menu-widget .' . esc_attr( $this->id ) . ' .dropdown-menu .sub-menu li a.menu-link:hover{';
 							echo 'color:' . esc_attr( $nav_link_hover_color ) . ';';
 						echo '}';
 						echo '.custom-menu-widget .' . esc_attr( $this->id ) . '.oceanwp-custom-menu > ul.click-menu .open-this:hover{';
@@ -240,6 +246,8 @@ if ( ! class_exists( 'Ocean_Extra_Custom_Menu_Widget' ) ) {
 			$instance['line_height']      		= strip_tags( $new_instance['line_height'] );
 			$instance['letter_spacing']      	= strip_tags( $new_instance['letter_spacing'] );
 			$instance['text_transform']      	= strip_tags( $new_instance['text_transform'] );
+			// Saved with 2.7.0 or later: the link colors win over the theme's sidebar link rule (see widget()).
+			$instance['override_sidebar_links'] = 1;
 			return $instance;
 		}
 

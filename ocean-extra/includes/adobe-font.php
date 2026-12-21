@@ -133,6 +133,11 @@ if ( ! class_exists( 'OceanWP_Adobe_Font' ) ) {
 					throw new Exception( 'Project ID is invalid.' );
 				}
 
+				// A 200 answer that is not a kit (an error page, an empty body) is not a valid ID.
+				if ( ! $this->has_font_list( $response ) ) {
+					throw new Exception( 'Project ID is invalid.' );
+				}
+
 				$this->save( $project_id, $response );
 
 				return array(
@@ -150,6 +155,20 @@ if ( ! class_exists( 'OceanWP_Adobe_Font' ) ) {
 		}
 
 		/**
+		 * Whether an Adobe Fonts API answer holds a kit with a list of font families.
+		 *
+		 * @since 2.7.0
+		 *
+		 * @param array $response_data The API response.
+		 * @return bool
+		 */
+		private function has_font_list( $response_data ) {
+			$data = json_decode( wp_remote_retrieve_body( $response_data ), true );
+
+			return isset( $data['kit']['families'] ) && is_array( $data['kit']['families'] );
+		}
+
+		/**
 		 * Save settings for Adobe Fonts
 		 *
 		 * @param string $project_id    Returns Adobe fonts project ID.
@@ -159,7 +178,7 @@ if ( ! class_exists( 'OceanWP_Adobe_Font' ) ) {
 			$project_info = array();
 
 			$data     = json_decode( wp_remote_retrieve_body( $response_data ), true );
-			$families = $data['kit']['families'];
+			$families = $this->has_font_list( $response_data ) ? $data['kit']['families'] : array();
 
 			foreach ( $families as $family ) {
 

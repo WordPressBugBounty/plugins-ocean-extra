@@ -46,6 +46,29 @@ if ( ! class_exists( 'OceanWP_Post_Settings' ) ) {
 		private static $_instance = null;
 
 		/**
+		 * Meta keys that add-ons register with the missing sanitize_absint() although they hold
+		 * decimals: Ocean Modal Window 2.3.6 and older name it for the font size, line height and
+		 * letter spacing, where absint() would turn 1.5 into 1. They get sanitize_text_field(),
+		 * as Ocean Modal Window 2.3.7 names itself. Keys an add-on registers with another
+		 * callback keep it.
+		 *
+		 * @since 2.7.0
+		 *
+		 * @var string[]
+		 */
+		private static $decimal_meta_keys = array(
+			'oceanwp_mw_font_size',
+			'oceanwp_mw_tablet_font_size',
+			'oceanwp_mw_mobile_font_size',
+			'oceanwp_mw_line_height',
+			'oceanwp_mw_tablet_line_height',
+			'oceanwp_mw_mobile_line_height',
+			'oceanwp_mw_letter_spacing',
+			'oceanwp_mw_tablet_letter_spacing',
+			'oceanwp_mw_mobile_letter_spacing',
+		);
+
+		/**
 		 * Main OceanWP_Post_Settings Instance
 		 *
 		 * @static
@@ -115,9 +138,14 @@ if ( ! class_exists( 'OceanWP_Post_Settings' ) ) {
 			foreach ( $settings as $key => $value ) {
 
 				$sanitize_callback = isset($value['sanitize']) ? $value['sanitize'] : null;
+				// Add-ons name a global sanitize_absint() that does not exist; without a
+				// callable callback, register_meta() would save the value unsanitized.
+				if ( 'sanitize_absint' === $sanitize_callback && ! function_exists( 'sanitize_absint' ) ) {
+					$sanitize_callback = in_array( $key, self::$decimal_meta_keys, true ) ? 'sanitize_text_field' : 'absint';
+				}
 				$auth_callback = in_array( $key, $shortcode_meta_keys, true )
 					? array( $this, 'authorize_shortcode_meta' )
-					: '__return_true';
+					: array( $this, 'authorize_meta' );
 
 				$args = array(
 					'object_subtype' => $value['subType'],
@@ -132,6 +160,19 @@ if ( ! class_exists( 'OceanWP_Post_Settings' ) ) {
 				// Register meta.
 				register_meta( 'post', $key, $args );
 			}
+		}
+
+		/**
+		 * Authorize updates to post settings meta: the user must be able to edit the post.
+		 *
+		 * @param bool   $allowed   Whether the user is allowed to edit the meta key.
+		 * @param string $meta_key  Meta key being checked.
+		 * @param int    $object_id Post ID.
+		 * @param int    $user_id   User ID.
+		 * @return bool
+		 */
+		public function authorize_meta( $allowed, $meta_key, $object_id, $user_id ) {
+			return user_can( $user_id, 'edit_post', $object_id );
 		}
 
 		/**
@@ -221,8 +262,11 @@ if ( ! class_exists( 'OceanWP_Post_Settings' ) ) {
 			// Check if the current post type is in the list to check.
 			if ( in_array( $post_type, $post_types_to_check ) ) {
 
-				// Check if 'custom-fields' support already exists.
-				if ( ! isset( $args['supports'] ) || ! in_array( 'custom-fields', $args['supports'] ) ) {
+				// Check if 'custom-fields' support already exists. supports => false (no features at
+				// all) is valid in register_post_type(), so it gets only 'custom-fields'.
+				if ( ! isset( $args['supports'] ) || false === $args['supports'] ) {
+					$args['supports'] = array( 'custom-fields' );
+				} elseif ( is_array( $args['supports'] ) && ! in_array( 'custom-fields', $args['supports'] ) ) {
 					$args['supports'][] = 'custom-fields';
 				}
 			}

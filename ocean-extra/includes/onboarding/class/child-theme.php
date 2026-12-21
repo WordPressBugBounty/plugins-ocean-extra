@@ -204,6 +204,9 @@ if ( ! class_exists( 'OE_Onboarding_Child_Theme' ) ) {
 
 				$this->make_screenshot($path);
 				$allowed_themes = get_option('allowedthemes');
+				if ( ! is_array( $allowed_themes ) ) {
+					$allowed_themes = array();
+				}
 				$allowed_themes[$slug] = true;
 
 				update_option('allowedthemes', $allowed_themes);

@@ -2,14 +2,14 @@
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Ocean Extra 2.6.5\n"
+"Project-Id-Version: Ocean Extra 2.7.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/ocean-extra\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-25T13:33:37+00:00\n"
+"POT-Creation-Date: 2026-12-20T09:27:44+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: ocean-extra\n"
@@ -70,8 +70,8 @@ msgstr ""
 msgid "Cheatin&#8217; huh?"
 msgstr ""
 
-#: includes/adobe-font.php:211
-#: includes/adobe-font.php:237
+#: includes/adobe-font.php:230
+#: includes/adobe-font.php:256
 msgid "OE Adobe Fonts"
 msgstr ""
 
@@ -83,11 +83,11 @@ msgstr ""
 msgid "Custom CSS/JS"
 msgstr ""
 
-#: includes/custom-code.php:66
+#: includes/custom-code.php:81
 msgid "Custom JS"
 msgstr ""
 
-#: includes/custom-code.php:67
+#: includes/custom-code.php:82
 msgid "You need to reload to see the changes. No need to add the <script> tags."
 msgstr ""
 
@@ -105,8 +105,8 @@ msgid "OceanWP has detailed documentation and comprehensive user guides availabl
 msgstr ""
 
 #: includes/customizer/customizer.php:99
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/setup-choices.js:41
 msgid "Website Templates"
 msgstr ""
@@ -154,14 +154,6 @@ msgstr ""
 msgid "This widget requires JavaScript."
 msgstr ""
 
-#: includes/mautic.php:111
-msgid "Connection to mailing server failed."
-msgstr ""
-
-#: includes/mautic.php:117
-msgid "Subscription failed. Please try again."
-msgstr ""
-
 #: includes/menu-icons/includes/library/form-fields.php:131
 #, php-format
 msgid "%1$s: Type %2$s is not supported, reverting to text."
@@ -190,14 +182,14 @@ msgstr ""
 
 #: includes/menu-icons/includes/library/icon-selector/includes/fields/base.php:48
 #: includes/menu-icons/includes/library/icon-selector/includes/loader.php:187
-#: includes/menu-icons/includes/settings.php:598
+#: includes/menu-icons/includes/settings.php:602
 msgid "Select Icon"
 msgstr ""
 
 #: includes/menu-icons/includes/library/icon-selector/includes/fields/base.php:49
 #: includes/menu-icons/includes/library/icon-selector/includes/types/elusive.php:453
 #: includes/menu-icons/includes/picker.php:84
-#: includes/menu-icons/includes/settings.php:600
+#: includes/menu-icons/includes/settings.php:604
 #: includes/post-settings/assets/index.js:1
 #: includes/post-settings/assets/index.js:3
 #: includes/post-settings/oe-ps-src/controls/image-picker/index.js:73
@@ -236,13 +228,13 @@ msgid "Icon Picker"
 msgstr ""
 
 #: includes/menu-icons/includes/library/icon-selector/includes/loader.php:186
-#: includes/menu-icons/includes/settings.php:602
+#: includes/menu-icons/includes/settings.php:606
 #: includes/panel/classes/class-install-demos.php:107
 #: includes/panel/classes/class-install-demos.php:119
 #: includes/themepanel/views/panes/install-demos-catalog.php:59
 #: includes/themepanel/views/panes/install-demos-catalog.php:75
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/view-templates.js:265
 #: includes/onboarding/oe-sw-src/app/modal/modules/view-templates.js:292
 #: includes/onboarding/oe-sw-src/app/modal/modules/view-templates.js:344
@@ -509,8 +501,8 @@ msgid "View Site"
 msgstr ""
 
 #: includes/menu-icons/includes/library/icon-selector/includes/types/dashicons.php:299
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/data-import.jsx:139
 msgid "Widgets"
 msgstr ""
@@ -824,8 +816,8 @@ msgstr ""
 
 #: includes/menu-icons/includes/library/icon-selector/includes/types/dashicons.php:659
 #: includes/menu-icons/includes/library/icon-selector/includes/types/dashicons.php:664
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/newsletter.jsx:140
 #: includes/onboarding/oe-sw-src/app/modal/modules/newsletter copy.jsx:364
 msgid "Email"
@@ -923,9 +915,9 @@ msgid "Category"
 msgstr ""
 
 #: includes/menu-icons/includes/library/icon-selector/includes/types/dashicons.php:769
-#: includes/menu-icons/includes/settings.php:310
-#: includes/widgets/about-me.php:421
-#: includes/widgets/contact-info.php:405
+#: includes/menu-icons/includes/settings.php:314
+#: includes/widgets/about-me.php:426
+#: includes/widgets/contact-info.php:410
 #: includes/widgets/custom-links.php:155
 #: includes/widgets/instagram.php:124
 #: includes/widgets/instagram.php:209
@@ -935,12 +927,12 @@ msgstr ""
 
 #: includes/menu-icons/includes/library/icon-selector/includes/types/dashicons.php:774
 #: includes/menu-icons/includes/library/icon-selector/includes/types/dashicons.php:779
-#: includes/menu-icons/includes/settings.php:306
+#: includes/menu-icons/includes/settings.php:310
 #: includes/themepanel/views/panes/system-info-details.php:62
 #: includes/themepanel/views/panes/system-info-details.php:248
 #: includes/themepanel/views/panes/system-info-details.php:306
-#: includes/widgets/about-me.php:420
-#: includes/widgets/contact-info.php:404
+#: includes/widgets/about-me.php:425
+#: includes/widgets/contact-info.php:409
 #: includes/widgets/custom-links.php:121
 #: includes/widgets/custom-links.php:154
 #: includes/widgets/instagram.php:116
@@ -1089,9 +1081,9 @@ msgstr ""
 #: includes/metabox/metabox.php:1782
 #: includes/preloader/customizer.php:118
 #: includes/preloader/customizer.php:119
-#: includes/widgets/contact-info.php:341
-#: includes/widgets/contact-info.php:382
-#: includes/widgets/custom-menu.php:366
+#: includes/widgets/contact-info.php:346
+#: includes/widgets/contact-info.php:387
+#: includes/widgets/custom-menu.php:374
 #: includes/widgets/tags.php:359
 #: includes/onboarding/oe-sw-src/app/components/typography/font-family.js:40
 #: includes/onboarding/oe-sw-src/app/components/typography/font-family.js:63
@@ -1132,9 +1124,9 @@ msgid "Spreadsheet"
 msgstr ""
 
 #: includes/menu-icons/includes/library/icon-selector/includes/types/dashicons.php:904
-#: includes/widgets/contact-info.php:389
-#: includes/widgets/contact-info.php:557
-#: includes/widgets/mailchimp.php:256
+#: includes/widgets/contact-info.php:394
+#: includes/widgets/contact-info.php:562
+#: includes/widgets/mailchimp.php:297
 msgid "Text"
 msgstr ""
 
@@ -1481,7 +1473,7 @@ msgstr ""
 #: includes/menu-icons/includes/library/icon-selector/includes/types/genericon.php:642
 #: includes/menu-icons/includes/library/icon-selector/includes/types/simple-line-icons.php:837
 #: includes/metabox/metabox.php:1650
-#: includes/widgets/custom-menu.php:327
+#: includes/widgets/custom-menu.php:335
 #: includes/post-settings/assets/index.js:3
 #: includes/post-settings/oe-ps-src/sidebar/settings/post.js:80
 msgid "Link"
@@ -1966,7 +1958,7 @@ msgid "Font"
 msgstr ""
 
 #: includes/menu-icons/includes/library/icon-selector/includes/types/elusive.php:898
-#: includes/menu-icons/includes/settings.php:377
+#: includes/menu-icons/includes/settings.php:381
 #: includes/preloader/customizer.php:467
 #: includes/preloader/customizer.php:475
 #: includes/preloader/customizer.php:482
@@ -2435,8 +2427,8 @@ msgstr ""
 
 #: includes/menu-icons/includes/library/icon-selector/includes/types/fa.php:249
 #: includes/menu-icons/includes/library/icon-selector/includes/types/fas.php:959
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/view-templates.js:368
 #: includes/onboarding/oe-sw-src/app/modal/modules/view-templates copy.js:436
 msgid "Copyright"
@@ -3707,8 +3699,8 @@ msgid "Hourglass Start"
 msgstr ""
 
 #: includes/menu-icons/includes/library/icon-selector/includes/types/fas.php:1704
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/colors.js:17
 msgid "Ice Cream"
 msgstr ""
@@ -4969,7 +4961,7 @@ msgid "Unsubscribe"
 msgstr ""
 
 #: includes/menu-icons/includes/library/icon-selector/includes/types/genericon.php:277
-#: includes/menu-icons/includes/settings.php:346
+#: includes/menu-icons/includes/settings.php:350
 msgid "Top"
 msgstr ""
 
@@ -5531,134 +5523,134 @@ msgid "Icon:"
 msgstr ""
 
 #: includes/menu-icons/includes/picker.php:83
-#: includes/menu-icons/includes/settings.php:599
+#: includes/menu-icons/includes/settings.php:603
 msgid "Select"
 msgstr ""
 
 #: includes/menu-icons/includes/picker.php:117
 #: includes/preloader/customizer.php:648
-#: includes/widgets/custom-menu.php:326
+#: includes/widgets/custom-menu.php:334
 msgid "Icon"
 msgstr ""
 
-#: includes/menu-icons/includes/settings.php:240
+#: includes/menu-icons/includes/settings.php:244
 msgid "<strong>Menu Icons Settings</strong> have been successfully updated."
 msgstr ""
 
-#: includes/menu-icons/includes/settings.php:241
+#: includes/menu-icons/includes/settings.php:245
 msgid "<strong>Menu Icons Settings</strong> have been successfully reset."
 msgstr ""
 
-#: includes/menu-icons/includes/settings.php:263
+#: includes/menu-icons/includes/settings.php:267
 msgid "Menu Icons Settings"
 msgstr ""
 
-#: includes/menu-icons/includes/settings.php:301
+#: includes/menu-icons/includes/settings.php:305
 msgid "Hide Text"
 msgstr ""
 
-#: includes/menu-icons/includes/settings.php:317
+#: includes/menu-icons/includes/settings.php:321
 #: includes/metabox/metabox.php:1247
 #: includes/post-settings/assets/index.js:3
 #: includes/post-settings/oe-ps-src/sidebar/settings/title.js:207
 msgid "Position"
 msgstr ""
 
-#: includes/menu-icons/includes/settings.php:322
+#: includes/menu-icons/includes/settings.php:326
 #: includes/widgets/instagram.php:121
 msgid "Before"
 msgstr ""
 
-#: includes/menu-icons/includes/settings.php:326
+#: includes/menu-icons/includes/settings.php:330
 msgid "After"
 msgstr ""
 
-#: includes/menu-icons/includes/settings.php:330
+#: includes/menu-icons/includes/settings.php:334
 msgid "Below"
 msgstr ""
 
-#: includes/menu-icons/includes/settings.php:337
+#: includes/menu-icons/includes/settings.php:341
 msgid "Vertical Align"
 msgstr ""
 
-#: includes/menu-icons/includes/settings.php:342
+#: includes/menu-icons/includes/settings.php:346
 msgid "Super"
 msgstr ""
 
-#: includes/menu-icons/includes/settings.php:350
+#: includes/menu-icons/includes/settings.php:354
 msgid "Text Top"
 msgstr ""
 
-#: includes/menu-icons/includes/settings.php:354
+#: includes/menu-icons/includes/settings.php:358
 msgid "Middle"
 msgstr ""
 
-#: includes/menu-icons/includes/settings.php:358
+#: includes/menu-icons/includes/settings.php:362
 msgid "Baseline"
 msgstr ""
 
-#: includes/menu-icons/includes/settings.php:362
+#: includes/menu-icons/includes/settings.php:366
 msgid "Text Bottom"
 msgstr ""
 
-#: includes/menu-icons/includes/settings.php:366
+#: includes/menu-icons/includes/settings.php:370
 msgid "Bottom"
 msgstr ""
 
-#: includes/menu-icons/includes/settings.php:370
+#: includes/menu-icons/includes/settings.php:374
 msgid "Sub"
 msgstr ""
 
-#: includes/menu-icons/includes/settings.php:388
+#: includes/menu-icons/includes/settings.php:392
 msgid "SVG Width"
 msgstr ""
 
-#: includes/menu-icons/includes/settings.php:399
+#: includes/menu-icons/includes/settings.php:403
 msgid "Image Size"
 msgstr ""
 
-#: includes/menu-icons/includes/settings.php:435
+#: includes/menu-icons/includes/settings.php:439
 msgid "Global"
 msgstr ""
 
-#: includes/menu-icons/includes/settings.php:436
+#: includes/menu-icons/includes/settings.php:440
 msgid "Global settings"
 msgstr ""
 
-#: includes/menu-icons/includes/settings.php:441
+#: includes/menu-icons/includes/settings.php:445
 msgid "Icon Types"
 msgstr ""
 
-#: includes/menu-icons/includes/settings.php:457
+#: includes/menu-icons/includes/settings.php:461
 msgid "Current Menu"
 msgstr ""
 
-#: includes/menu-icons/includes/settings.php:459
+#: includes/menu-icons/includes/settings.php:463
 #, php-format
 msgid "\"%s\" menu settings"
 msgstr ""
 
-#: includes/menu-icons/includes/settings.php:548
+#: includes/menu-icons/includes/settings.php:552
 msgid "Discard all changes and reset to default state"
 msgstr ""
 
-#: includes/menu-icons/includes/settings.php:549
+#: includes/menu-icons/includes/settings.php:553
 #: includes/post-settings/assets/index.js:1
 #: includes/post-settings/oe-ps-src/sidebar/settings/reset-options/reset.js:133
 msgid "Reset"
 msgstr ""
 
-#: includes/menu-icons/includes/settings.php:558
+#: includes/menu-icons/includes/settings.php:562
 msgid "Save Settings"
 msgstr ""
 
-#: includes/menu-icons/includes/settings.php:601
+#: includes/menu-icons/includes/settings.php:605
 msgid "Change"
 msgstr ""
 
-#: includes/menu-icons/includes/settings.php:603
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/menu-icons/includes/settings.php:607
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/view-templates.js:455
 #: includes/onboarding/oe-sw-src/app/modal/modules/view-templates.js:460
 #: includes/onboarding/oe-sw-src/app/modal/modules/view-templates copy.js:506
@@ -6044,7 +6036,7 @@ msgstr ""
 #: includes/metabox/metabox.php:659
 #: includes/widgets/custom-header-logo.php:110
 #: includes/widgets/custom-header-nav.php:116
-#: includes/widgets/custom-menu.php:311
+#: includes/widgets/custom-menu.php:319
 #: includes/widgets/instagram.php:252
 #: includes/post-settings/assets/index.js:1
 #: includes/post-settings/oe-ps-src/sidebar/settings/header.js:149
@@ -6091,8 +6083,8 @@ msgstr ""
 #: includes/metabox/metabox.php:713
 #: includes/metabox/metabox.php:723
 #: includes/preloader/customizer.php:231
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/logo.js:51
 #: includes/post-settings/assets/index.js:2
 #: includes/post-settings/oe-ps-src/sidebar/settings/logo.js:83
@@ -6104,8 +6096,8 @@ msgid "Select a custom logo on this page/post."
 msgstr ""
 
 #: includes/metabox/metabox.php:740
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/logo.js:64
 #: includes/post-settings/assets/index.js:2
 #: includes/post-settings/oe-ps-src/sidebar/settings/logo.js:88
@@ -6271,20 +6263,20 @@ msgid "Select a color for the simple social style. Hex code, ex: #13aff0"
 msgstr ""
 
 #: includes/metabox/metabox.php:1105
-#: includes/widgets/about-me.php:373
-#: includes/widgets/contact-info.php:375
-#: includes/widgets/contact-info.php:418
-#: includes/widgets/contact-info.php:442
-#: includes/widgets/contact-info.php:466
-#: includes/widgets/contact-info.php:490
-#: includes/widgets/contact-info.php:509
-#: includes/widgets/contact-info.php:533
+#: includes/widgets/about-me.php:378
+#: includes/widgets/contact-info.php:380
+#: includes/widgets/contact-info.php:423
+#: includes/widgets/contact-info.php:447
+#: includes/widgets/contact-info.php:471
+#: includes/widgets/contact-info.php:495
+#: includes/widgets/contact-info.php:514
+#: includes/widgets/contact-info.php:538
 #: includes/widgets/custom-links.php:139
-#: includes/widgets/custom-menu.php:290
+#: includes/widgets/custom-menu.php:298
 #: includes/widgets/facebook.php:185
 #: includes/widgets/flickr.php:114
 #: includes/widgets/instagram.php:135
-#: includes/widgets/mailchimp.php:250
+#: includes/widgets/mailchimp.php:291
 #: includes/widgets/recent-posts.php:223
 #: includes/widgets/recent-posts.php:304
 #: includes/widgets/social-share.php:347
@@ -6520,7 +6512,7 @@ msgid "Enable or disable the page title breadcrumbs."
 msgstr ""
 
 #: includes/metabox/metabox.php:1436
-#: includes/widgets/about-me.php:403
+#: includes/widgets/about-me.php:408
 #: includes/widgets/social.php:501
 #: includes/post-settings/assets/index.js:3
 #: includes/post-settings/oe-ps-src/sidebar/settings/breadcrumbs.js:83
@@ -6627,8 +6619,8 @@ msgid "Choose your target for the url. This setting is used for your link post f
 msgstr ""
 
 #: includes/metabox/metabox.php:1670
-#: includes/widgets/about-me.php:413
-#: includes/widgets/contact-info.php:396
+#: includes/widgets/about-me.php:418
+#: includes/widgets/contact-info.php:401
 #: includes/widgets/custom-links.php:147
 #: includes/widgets/instagram.php:263
 #: includes/widgets/social.php:460
@@ -6638,8 +6630,8 @@ msgid "Self"
 msgstr ""
 
 #: includes/metabox/metabox.php:1671
-#: includes/widgets/about-me.php:412
-#: includes/widgets/contact-info.php:397
+#: includes/widgets/about-me.php:417
+#: includes/widgets/contact-info.php:402
 #: includes/widgets/custom-links.php:120
 #: includes/widgets/custom-links.php:146
 #: includes/widgets/instagram.php:262
@@ -6706,6 +6698,14 @@ msgstr ""
 #: includes/post-settings/assets/index.js:3
 #: includes/post-settings/oe-ps-src/sidebar/settings/title.js:183
 msgid "Solid Color and White Text"
+msgstr ""
+
+#: includes/newsletter-signup.php:101
+msgid "Connection to mailing server failed."
+msgstr ""
+
+#: includes/newsletter-signup.php:107
+msgid "Subscription failed. Please try again."
 msgstr ""
 
 #: includes/ocean-extra-strings.php:32
@@ -7171,19 +7171,23 @@ msgstr ""
 msgid "Settings updated successfully"
 msgstr ""
 
-#: includes/onboarding/class/rest.php:345
+#: includes/onboarding/class/rest.php:316
+msgid "Reset options must be a list"
+msgstr ""
+
+#: includes/onboarding/class/rest.php:350
 msgid "Cleanup Completed!"
 msgstr ""
 
-#: includes/onboarding/class/rest.php:479
+#: includes/onboarding/class/rest.php:484
 msgid "Setup completed successfully."
 msgstr ""
 
-#: includes/onboarding/class/rest.php:545
+#: includes/onboarding/class/rest.php:550
 msgid "Mode Applied"
 msgstr ""
 
-#: includes/onboarding/class/rest.php:548
+#: includes/onboarding/class/rest.php:553
 msgid "No color mode applied"
 msgstr ""
 
@@ -7204,21 +7208,21 @@ msgid "Setup Wizard"
 msgstr ""
 
 #: includes/panel/assets/class-plugin-installer.php:39
-#: includes/panel/assets/class-plugin-installer.php:512
+#: includes/panel/assets/class-plugin-installer.php:560
 #: includes/panel/demos.php:1127
 msgid "Install Now"
 msgstr ""
 
 #: includes/panel/assets/class-plugin-installer.php:69
 #: includes/panel/assets/class-plugin-installer.php:148
-#: includes/panel/assets/class-plugin-installer.php:514
+#: includes/panel/assets/class-plugin-installer.php:562
 #: includes/panel/demos.php:1131
 msgid "Activated"
 msgstr ""
 
 #: includes/panel/assets/class-plugin-installer.php:73
 #: includes/panel/assets/class-plugin-installer.php:152
-#: includes/panel/assets/class-plugin-installer.php:513
+#: includes/panel/assets/class-plugin-installer.php:561
 #: includes/panel/demos.php:1122
 msgid "Activate"
 msgstr ""
@@ -7235,9 +7239,9 @@ msgid "More Details"
 msgstr ""
 
 #: includes/panel/assets/class-plugin-installer.php:236
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
-#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:1435
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
+#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:1492
 msgid "Get This Plugin"
 msgstr ""
 
@@ -7246,8 +7250,8 @@ msgid "Get This Add On"
 msgstr ""
 
 #: includes/panel/assets/class-plugin-installer.php:257
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/view-templates.js:380
 #: includes/onboarding/oe-sw-src/app/modal/modules/view-templates copy.js:448
 msgid "Premium"
@@ -7258,17 +7262,23 @@ msgid "Sorry, you are not allowed to install plugins on this site."
 msgstr ""
 
 #: includes/panel/assets/class-plugin-installer.php:281
-#: includes/panel/assets/class-plugin-installer.php:348
-#: includes/panel/assets/class-plugin-installer.php:416
+#: includes/panel/assets/class-plugin-installer.php:357
+#: includes/panel/assets/class-plugin-installer.php:434
 msgid "Error - unable to verify nonce, please try again."
 msgstr ""
 
-#: includes/panel/assets/class-plugin-installer.php:340
-#: includes/panel/assets/class-plugin-installer.php:408
+#: includes/panel/assets/class-plugin-installer.php:288
+#: includes/panel/assets/class-plugin-installer.php:364
+#: includes/panel/assets/class-plugin-installer.php:441
+msgid "Invalid plugin."
+msgstr ""
+
+#: includes/panel/assets/class-plugin-installer.php:349
+#: includes/panel/assets/class-plugin-installer.php:426
 msgid "Sorry, you are not allowed to activate plugins on this site."
 msgstr ""
 
-#: includes/panel/assets/class-plugin-installer.php:511
+#: includes/panel/assets/class-plugin-installer.php:559
 msgid "Are you sure you want to install this plugin?"
 msgstr ""
 
@@ -7331,10 +7341,10 @@ msgid "Activating"
 msgstr ""
 
 #: includes/panel/demos.php:110
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
-#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:899
-#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:1023
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
+#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:941
+#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:1068
 msgid "Active"
 msgstr ""
 
@@ -7349,9 +7359,9 @@ msgid "Importing a demo template allows you to kick-start your website fast, ins
 msgstr ""
 
 #: includes/panel/demos.php:1021
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
-#: includes/onboarding/oe-sw-src/app/modal/modules/required-plugins.jsx:34
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
+#: includes/onboarding/oe-sw-src/app/modal/modules/required-plugins.jsx:54
 msgid "Required Plugins"
 msgstr ""
 
@@ -7559,72 +7569,72 @@ msgid "Yes! I want the Upgrade"
 msgstr ""
 
 #: includes/panel/theme-panel.php:171
-#: includes/themepanel/theme-panel.php:530
+#: includes/themepanel/theme-panel.php:588
 msgid "Site Style & Settings Panel"
 msgstr ""
 
 #: includes/panel/theme-panel.php:174
-#: includes/themepanel/theme-panel.php:533
+#: includes/themepanel/theme-panel.php:591
 msgid "Colors Panel"
 msgstr ""
 
 #: includes/panel/theme-panel.php:177
-#: includes/themepanel/theme-panel.php:536
+#: includes/themepanel/theme-panel.php:594
 msgid "Site Page Settings Panel"
 msgstr ""
 
 #: includes/panel/theme-panel.php:180
-#: includes/themepanel/theme-panel.php:539
+#: includes/themepanel/theme-panel.php:597
 msgid "Site Performance Panel"
 msgstr ""
 
 #: includes/panel/theme-panel.php:183
-#: includes/themepanel/theme-panel.php:542
+#: includes/themepanel/theme-panel.php:600
 msgid "SEO Panel"
 msgstr ""
 
 #: includes/panel/theme-panel.php:189
-#: includes/themepanel/theme-panel.php:548
+#: includes/themepanel/theme-panel.php:606
 msgid "General Panel"
 msgstr ""
 
 #: includes/panel/theme-panel.php:195
-#: includes/themepanel/theme-panel.php:554
+#: includes/themepanel/theme-panel.php:612
 msgid "Typography Panel"
 msgstr ""
 
 #: includes/panel/theme-panel.php:198
-#: includes/themepanel/theme-panel.php:557
+#: includes/themepanel/theme-panel.php:615
 msgid "Top Bar Panel"
 msgstr ""
 
 #: includes/panel/theme-panel.php:201
-#: includes/themepanel/theme-panel.php:560
+#: includes/themepanel/theme-panel.php:618
 msgid "Header Panel"
 msgstr ""
 
 #: includes/panel/theme-panel.php:204
-#: includes/themepanel/theme-panel.php:563
+#: includes/themepanel/theme-panel.php:621
 msgid "Blog Panel"
 msgstr ""
 
 #: includes/panel/theme-panel.php:207
-#: includes/themepanel/theme-panel.php:566
+#: includes/themepanel/theme-panel.php:624
 msgid "Sidebar Panel"
 msgstr ""
 
 #: includes/panel/theme-panel.php:210
-#: includes/themepanel/theme-panel.php:569
+#: includes/themepanel/theme-panel.php:627
 msgid "Footer Widgets Panel"
 msgstr ""
 
 #: includes/panel/theme-panel.php:213
-#: includes/themepanel/theme-panel.php:572
+#: includes/themepanel/theme-panel.php:630
 msgid "Footer Bottom Panel"
 msgstr ""
 
 #: includes/panel/theme-panel.php:216
-#: includes/themepanel/theme-panel.php:575
+#: includes/themepanel/theme-panel.php:633
 msgid "Custom CSS/JS Panel"
 msgstr ""
 
@@ -7705,11 +7715,15 @@ msgstr ""
 msgid "You do not have sufficient permissions to install plugins."
 msgstr ""
 
-#: includes/plugins-tab.php:169
+#: includes/plugins-tab.php:167
+msgid "The plugin could not be installed."
+msgstr ""
+
+#: includes/plugins-tab.php:179
 msgid "You do not have sufficient permissions to activate plugins."
 msgstr ""
 
-#: includes/plugins-tab.php:176
+#: includes/plugins-tab.php:186
 msgid "Plugin file does not exist."
 msgstr ""
 
@@ -7864,10 +7878,10 @@ msgid "Size (px)"
 msgstr ""
 
 #: includes/preloader/customizer.php:343
-#: includes/widgets/contact-info.php:423
-#: includes/widgets/contact-info.php:447
-#: includes/widgets/contact-info.php:471
-#: includes/widgets/contact-info.php:495
+#: includes/widgets/contact-info.php:428
+#: includes/widgets/contact-info.php:452
+#: includes/widgets/contact-info.php:476
+#: includes/widgets/contact-info.php:500
 msgid "Content"
 msgstr ""
 
@@ -7978,23 +7992,23 @@ msgid "Authentication required."
 msgstr ""
 
 #: includes/shortcodes/shortcodes.php:447
-#: includes/shortcodes/shortcodes.php:635
-#: includes/shortcodes/shortcodes.php:666
-#: includes/shortcodes/shortcodes.php:929
+#: includes/shortcodes/shortcodes.php:636
+#: includes/shortcodes/shortcodes.php:667
+#: includes/shortcodes/shortcodes.php:930
 msgid "This shortcode only works in front end"
 msgstr ""
 
-#: includes/shortcodes/shortcodes.php:700
-#: includes/shortcodes/shortcodes.php:818
+#: includes/shortcodes/shortcodes.php:701
+#: includes/shortcodes/shortcodes.php:819
 msgid "Buy for %left_to_free% more and get free shipping"
 msgstr ""
 
-#: includes/shortcodes/shortcodes.php:704
-#: includes/shortcodes/shortcodes.php:819
+#: includes/shortcodes/shortcodes.php:705
+#: includes/shortcodes/shortcodes.php:820
 msgid "You have Free delivery!"
 msgstr ""
 
-#: includes/shortcodes/shortcodes.php:1034
+#: includes/shortcodes/shortcodes.php:1035
 msgid "Last Updated on:"
 msgstr ""
 
@@ -8055,47 +8069,50 @@ msgid "Single Ocean Portfolio item"
 msgstr ""
 
 #: includes/themepanel/theme-panel.php:131
-#: includes/themepanel/theme-panel.php:172
-#: includes/themepanel/theme-panel.php:203
-#: includes/themepanel/theme-panel.php:215
-#: includes/themepanel/theme-panel.php:224
-#: includes/themepanel/theme-panel.php:263
-#: includes/themepanel/theme-panel.php:389
+#: includes/themepanel/theme-panel.php:140
+#: includes/themepanel/theme-panel.php:179
+#: includes/themepanel/theme-panel.php:188
+#: includes/themepanel/theme-panel.php:217
+#: includes/themepanel/theme-panel.php:229
+#: includes/themepanel/theme-panel.php:238
+#: includes/themepanel/theme-panel.php:277
+#: includes/themepanel/theme-panel.php:286
+#: includes/themepanel/theme-panel.php:410
 msgid "Something went wrong"
 msgstr ""
 
-#: includes/themepanel/theme-panel.php:158
-#: includes/themepanel/theme-panel.php:189
-#: includes/themepanel/theme-panel.php:250
-#: includes/themepanel/theme-panel.php:287
+#: includes/themepanel/theme-panel.php:165
+#: includes/themepanel/theme-panel.php:203
+#: includes/themepanel/theme-panel.php:264
+#: includes/themepanel/theme-panel.php:308
 msgid "Settings saved successfully."
 msgstr ""
 
-#: includes/themepanel/theme-panel.php:242
+#: includes/themepanel/theme-panel.php:256
 msgid "Project ID is wrong."
 msgstr ""
 
-#: includes/themepanel/theme-panel.php:306
+#: includes/themepanel/theme-panel.php:327
 msgid "Settings successfully reset."
 msgstr ""
 
-#: includes/themepanel/theme-panel.php:429
+#: includes/themepanel/theme-panel.php:450
 msgid "Import file could not be found. Please try again."
 msgstr ""
 
-#: includes/themepanel/theme-panel.php:467
+#: includes/themepanel/theme-panel.php:488
 msgid "Settings imported successfully."
 msgstr ""
 
-#: includes/themepanel/theme-panel.php:474
+#: includes/themepanel/theme-panel.php:495
 msgid "Invalid Import Data."
 msgstr ""
 
-#: includes/themepanel/theme-panel.php:481
+#: includes/themepanel/theme-panel.php:502
 msgid "No import data found."
 msgstr ""
 
-#: includes/themepanel/theme-panel.php:844
+#: includes/themepanel/theme-panel.php:902
 msgid "View paid features"
 msgstr ""
 
@@ -8191,7 +8208,7 @@ msgid "Theme"
 msgstr ""
 
 #: includes/themepanel/views/panes/integration-cloudflare-turnstile.php:70
-#: includes/widgets/about-me.php:404
+#: includes/widgets/about-me.php:409
 #: includes/widgets/facebook.php:209
 #: includes/widgets/social.php:413
 #: includes/widgets/social.php:439
@@ -8200,7 +8217,7 @@ msgid "Light"
 msgstr ""
 
 #: includes/themepanel/views/panes/integration-cloudflare-turnstile.php:73
-#: includes/widgets/about-me.php:405
+#: includes/widgets/about-me.php:410
 #: includes/widgets/facebook.php:210
 #: includes/widgets/social-share.php:356
 #: includes/widgets/social.php:440
@@ -8363,8 +8380,8 @@ msgid "Author URL"
 msgstr ""
 
 #: includes/themepanel/views/panes/system-info-details.php:241
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/existing/cleanup.js:61
 #: includes/onboarding/oe-sw-src/app/modal/modules/cleanup.js:168
 msgid "Child Theme"
@@ -8599,49 +8616,49 @@ msgstr ""
 msgid "Opens in a new tab"
 msgstr ""
 
-#: includes/widgets/about-me.php:360
+#: includes/widgets/about-me.php:365
 msgid "About Me"
 msgstr ""
 
-#: includes/widgets/about-me.php:362
+#: includes/widgets/about-me.php:367
 msgid "John Doe"
 msgstr ""
 
-#: includes/widgets/about-me.php:378
+#: includes/widgets/about-me.php:383
 #: includes/widgets/instagram.php:215
 msgid "Image URL"
 msgstr ""
 
-#: includes/widgets/about-me.php:380
+#: includes/widgets/about-me.php:385
 #: includes/widgets/instagram.php:217
 msgid "Upload Image"
 msgstr ""
 
-#: includes/widgets/about-me.php:384
+#: includes/widgets/about-me.php:389
 msgid "Name:"
 msgstr ""
 
-#: includes/widgets/about-me.php:389
+#: includes/widgets/about-me.php:394
 #: includes/widgets/instagram.php:235
 msgid "Description:"
 msgstr ""
 
-#: includes/widgets/about-me.php:400
+#: includes/widgets/about-me.php:405
 msgid "Social Style:"
 msgstr ""
 
-#: includes/widgets/about-me.php:410
+#: includes/widgets/about-me.php:415
 msgid "Social Link Target:"
 msgstr ""
 
-#: includes/widgets/about-me.php:418
-#: includes/widgets/contact-info.php:402
+#: includes/widgets/about-me.php:423
+#: includes/widgets/contact-info.php:407
 #: includes/widgets/custom-links.php:152
 #: includes/widgets/social.php:465
 msgid "Add Nofollow Link Rel:"
 msgstr ""
 
-#: includes/widgets/about-me.php:430
+#: includes/widgets/about-me.php:435
 #: includes/widgets/social.php:525
 msgid "Social Links"
 msgstr ""
@@ -8663,100 +8680,100 @@ msgstr ""
 msgid "Skype"
 msgstr ""
 
-#: includes/widgets/contact-info.php:340
+#: includes/widgets/contact-info.php:345
 msgid "Contact Info"
 msgstr ""
 
-#: includes/widgets/contact-info.php:346
-#: includes/widgets/contact-info.php:410
+#: includes/widgets/contact-info.php:351
+#: includes/widgets/contact-info.php:415
 msgid "Address:"
 msgstr ""
 
-#: includes/widgets/contact-info.php:347
+#: includes/widgets/contact-info.php:352
 msgid "Street Name, FL 54785"
 msgstr ""
 
-#: includes/widgets/contact-info.php:350
-#: includes/widgets/contact-info.php:434
+#: includes/widgets/contact-info.php:355
+#: includes/widgets/contact-info.php:439
 msgid "Phone:"
 msgstr ""
 
-#: includes/widgets/contact-info.php:354
-#: includes/widgets/contact-info.php:458
+#: includes/widgets/contact-info.php:359
+#: includes/widgets/contact-info.php:463
 msgid "Mobile:"
 msgstr ""
 
-#: includes/widgets/contact-info.php:358
-#: includes/widgets/contact-info.php:482
+#: includes/widgets/contact-info.php:363
+#: includes/widgets/contact-info.php:487
 msgid "Fax:"
 msgstr ""
 
-#: includes/widgets/contact-info.php:361
-#: includes/widgets/contact-info.php:501
+#: includes/widgets/contact-info.php:366
+#: includes/widgets/contact-info.php:506
 msgid "Email:"
 msgstr ""
 
-#: includes/widgets/contact-info.php:365
-#: includes/widgets/contact-info.php:525
+#: includes/widgets/contact-info.php:370
+#: includes/widgets/contact-info.php:530
 msgid "Website:"
 msgstr ""
 
-#: includes/widgets/contact-info.php:369
+#: includes/widgets/contact-info.php:374
 msgid "Skype Call Us"
 msgstr ""
 
-#: includes/widgets/contact-info.php:380
+#: includes/widgets/contact-info.php:385
 msgid "Style"
 msgstr ""
 
-#: includes/widgets/contact-info.php:383
+#: includes/widgets/contact-info.php:388
 msgid "Big Icons"
 msgstr ""
 
-#: includes/widgets/contact-info.php:384
+#: includes/widgets/contact-info.php:389
 msgid "No Icons"
 msgstr ""
 
-#: includes/widgets/contact-info.php:394
+#: includes/widgets/contact-info.php:399
 msgid "Links Target"
 msgstr ""
 
-#: includes/widgets/contact-info.php:413
-#: includes/widgets/contact-info.php:437
-#: includes/widgets/contact-info.php:461
-#: includes/widgets/contact-info.php:485
-#: includes/widgets/contact-info.php:504
-#: includes/widgets/contact-info.php:528
+#: includes/widgets/contact-info.php:418
+#: includes/widgets/contact-info.php:442
+#: includes/widgets/contact-info.php:466
+#: includes/widgets/contact-info.php:490
+#: includes/widgets/contact-info.php:509
+#: includes/widgets/contact-info.php:533
 msgid "Icon Class"
 msgstr ""
 
-#: includes/widgets/contact-info.php:428
-#: includes/widgets/contact-info.php:452
-#: includes/widgets/contact-info.php:476
+#: includes/widgets/contact-info.php:433
+#: includes/widgets/contact-info.php:457
+#: includes/widgets/contact-info.php:481
 msgid "Link (optional)"
 msgstr ""
 
-#: includes/widgets/contact-info.php:514
+#: includes/widgets/contact-info.php:519
 msgid "Email Address"
 msgstr ""
 
-#: includes/widgets/contact-info.php:519
+#: includes/widgets/contact-info.php:524
 msgid "Email Text"
 msgstr ""
 
-#: includes/widgets/contact-info.php:538
+#: includes/widgets/contact-info.php:543
 msgid "URL"
 msgstr ""
 
-#: includes/widgets/contact-info.php:543
+#: includes/widgets/contact-info.php:548
 msgid "URL Text"
 msgstr ""
 
-#: includes/widgets/contact-info.php:549
+#: includes/widgets/contact-info.php:554
 msgid "Skype:"
 msgstr ""
 
-#: includes/widgets/contact-info.php:552
+#: includes/widgets/contact-info.php:557
 msgid "Username"
 msgstr ""
 
@@ -8774,14 +8791,14 @@ msgstr ""
 
 #: includes/widgets/custom-header-logo.php:105
 #: includes/widgets/custom-header-nav.php:112
-#: includes/widgets/custom-menu.php:307
+#: includes/widgets/custom-menu.php:315
 #: includes/widgets/instagram.php:240
 msgid "Position:"
 msgstr ""
 
 #: includes/widgets/custom-header-logo.php:108
 #: includes/widgets/custom-header-nav.php:114
-#: includes/widgets/custom-menu.php:309
+#: includes/widgets/custom-menu.php:317
 #: includes/widgets/instagram.php:122
 #: includes/widgets/instagram.php:250
 msgid "Left"
@@ -8789,7 +8806,7 @@ msgstr ""
 
 #: includes/widgets/custom-header-logo.php:109
 #: includes/widgets/custom-header-nav.php:115
-#: includes/widgets/custom-menu.php:310
+#: includes/widgets/custom-menu.php:318
 #: includes/widgets/instagram.php:251
 msgid "Right"
 msgstr ""
@@ -8894,87 +8911,87 @@ msgstr ""
 msgid "Displays custom menu."
 msgstr ""
 
-#: includes/widgets/custom-menu.php:286
+#: includes/widgets/custom-menu.php:294
 #, php-format
 msgid "No menus have been created yet. <a href=\"%s\">Create some</a>."
 msgstr ""
 
-#: includes/widgets/custom-menu.php:295
+#: includes/widgets/custom-menu.php:303
 msgid "Select Menu:"
 msgstr ""
 
-#: includes/widgets/custom-menu.php:297
+#: includes/widgets/custom-menu.php:305
 msgid "&mdash; Select &mdash;"
 msgstr ""
 
-#: includes/widgets/custom-menu.php:316
+#: includes/widgets/custom-menu.php:324
 msgid "Dropdown Style:"
 msgstr ""
 
-#: includes/widgets/custom-menu.php:318
+#: includes/widgets/custom-menu.php:326
 msgid "Hover"
 msgstr ""
 
-#: includes/widgets/custom-menu.php:319
+#: includes/widgets/custom-menu.php:327
 msgid "Click"
 msgstr ""
 
-#: includes/widgets/custom-menu.php:324
+#: includes/widgets/custom-menu.php:332
 msgid "Target:"
 msgstr ""
 
-#: includes/widgets/custom-menu.php:329
+#: includes/widgets/custom-menu.php:337
 msgid "If the Click dropdown style is selected"
 msgstr ""
 
-#: includes/widgets/custom-menu.php:333
+#: includes/widgets/custom-menu.php:341
 msgid "Menu Padding:"
 msgstr ""
 
-#: includes/widgets/custom-menu.php:335
+#: includes/widgets/custom-menu.php:343
 #: includes/widgets/tags.php:308
 msgid "top left bottom right, eg: 15px 8px 15px 25px"
 msgstr ""
 
-#: includes/widgets/custom-menu.php:339
+#: includes/widgets/custom-menu.php:347
 msgid "Menu Link Color:"
 msgstr ""
 
-#: includes/widgets/custom-menu.php:344
+#: includes/widgets/custom-menu.php:352
 msgid "Menu Link Hover Color:"
 msgstr ""
 
-#: includes/widgets/custom-menu.php:349
+#: includes/widgets/custom-menu.php:357
 #: includes/widgets/tags.php:342
 msgid "Font Size (px):"
 msgstr ""
 
-#: includes/widgets/custom-menu.php:354
+#: includes/widgets/custom-menu.php:362
 #: includes/widgets/tags.php:347
 msgid "Line Height (px):"
 msgstr ""
 
-#: includes/widgets/custom-menu.php:359
+#: includes/widgets/custom-menu.php:367
 #: includes/widgets/tags.php:352
 msgid "Letter Spacing (px):"
 msgstr ""
 
-#: includes/widgets/custom-menu.php:364
+#: includes/widgets/custom-menu.php:372
 #: includes/widgets/tags.php:357
 msgid "Text Transform:"
 msgstr ""
 
-#: includes/widgets/custom-menu.php:367
+#: includes/widgets/custom-menu.php:375
 #: includes/widgets/tags.php:360
 msgid "Capitalize"
 msgstr ""
 
-#: includes/widgets/custom-menu.php:368
+#: includes/widgets/custom-menu.php:376
 #: includes/widgets/tags.php:361
 msgid "Lowercase"
 msgstr ""
 
-#: includes/widgets/custom-menu.php:369
+#: includes/widgets/custom-menu.php:377
 #: includes/widgets/tags.php:362
 msgid "Uppercase"
 msgstr ""
@@ -9199,7 +9216,7 @@ msgid "Link To"
 msgstr ""
 
 #: includes/widgets/instagram.php:189
-#: includes/widgets/instagram.php:526
+#: includes/widgets/instagram.php:555
 msgid "Instagram Image"
 msgstr ""
 
@@ -9267,25 +9284,27 @@ msgstr ""
 msgid "Leave empty for no button"
 msgstr ""
 
-#: includes/widgets/instagram.php:460
+#: includes/widgets/instagram.php:462
 msgid "No images found! <br> Try some other hashtag or username"
 msgstr ""
 
-#: includes/widgets/instagram.php:490
+#: includes/widgets/instagram.php:515
 msgid "Unable to communicate with Instagram."
 msgstr ""
 
-#: includes/widgets/instagram.php:494
+#: includes/widgets/instagram.php:519
 msgid "Instagram did not return a 200."
 msgstr ""
 
-#: includes/widgets/instagram.php:502
-#: includes/widgets/instagram.php:510
-#: includes/widgets/instagram.php:514
+#: includes/widgets/instagram.php:525
+#: includes/widgets/instagram.php:531
+#: includes/widgets/instagram.php:539
+#: includes/widgets/instagram.php:543
 msgid "Instagram has returned invalid data."
 msgstr ""
 
-#: includes/widgets/instagram.php:558
+#: includes/widgets/instagram.php:575
+#: includes/widgets/instagram.php:591
 msgid "Instagram did not return any images."
 msgstr ""
 
@@ -9297,48 +9316,48 @@ msgstr ""
 msgid "Displays mailchimp subscription form."
 msgstr ""
 
-#: includes/widgets/mailchimp.php:224
+#: includes/widgets/mailchimp.php:265
 msgid "Newsletter"
 msgstr ""
 
-#: includes/widgets/mailchimp.php:225
+#: includes/widgets/mailchimp.php:266
 msgid "Get all latest content delivered to your email a few times a month. Updates and news about all categories will send to you."
 msgstr ""
 
-#: includes/widgets/mailchimp.php:226
+#: includes/widgets/mailchimp.php:267
 msgid "Accept GDPR Terms"
 msgstr ""
 
-#: includes/widgets/mailchimp.php:229
+#: includes/widgets/mailchimp.php:270
 msgid "Your Email"
 msgstr ""
 
-#: includes/widgets/mailchimp.php:230
+#: includes/widgets/mailchimp.php:271
 msgid "Go"
 msgstr ""
 
-#: includes/widgets/mailchimp.php:241
+#: includes/widgets/mailchimp.php:282
 #, php-format
 msgid "You need to set your Api Key & List Id on the %1$ssettings page%2$s"
 msgstr ""
 
-#: includes/widgets/mailchimp.php:267
+#: includes/widgets/mailchimp.php:308
 msgid "GDPR Field Label"
 msgstr ""
 
-#: includes/widgets/mailchimp.php:272
+#: includes/widgets/mailchimp.php:313
 msgid "Input Width (px)"
 msgstr ""
 
-#: includes/widgets/mailchimp.php:277
+#: includes/widgets/mailchimp.php:318
 msgid "Input Height (px)"
 msgstr ""
 
-#: includes/widgets/mailchimp.php:282
+#: includes/widgets/mailchimp.php:323
 msgid "Placeholder"
 msgstr ""
 
-#: includes/widgets/mailchimp.php:287
+#: includes/widgets/mailchimp.php:328
 msgid "Submit Text"
 msgstr ""
 
@@ -9719,7 +9738,9 @@ msgid "Stay in Wizard"
 msgstr ""
 
 #: includes/onboarding/assets/dist/install-demo.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
 #: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/components/close-confirmation/index.js:91
 #: includes/onboarding/oe-sw-src/app/modal/modules/final.jsx:50
 #: includes/onboarding/oe-sw-src/app/modal/modules/site-type.js:48
@@ -9728,7 +9749,7 @@ msgstr ""
 
 #: includes/onboarding/assets/dist/install-demo.js:1
 #: includes/onboarding/assets/dist/setup-wizard.js:1
-#: includes/onboarding/oe-sw-src/app/components/media-upload/index.js:49
+#: includes/onboarding/oe-sw-src/app/components/media-upload/index.js:64
 #: includes/post-settings/assets/index.js:1
 #: includes/post-settings/assets/index.js:3
 #: includes/post-settings/oe-ps-src/controls/image-picker/index.js:63
@@ -9738,150 +9759,182 @@ msgstr ""
 
 #: includes/onboarding/assets/dist/install-demo.js:1
 #: includes/onboarding/assets/dist/setup-wizard.js:1
-#: includes/onboarding/oe-sw-src/app/components/media-upload/index.js:55
+#: includes/onboarding/oe-sw-src/app/components/media-upload/index.js:70
 msgid "Delete"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#. translators: %d: number of plugins that are already active.
+#: includes/onboarding/assets/dist/install-demo.js:2
+#: includes/onboarding/assets/dist/setup-wizard.js:2
+#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:889
+#, js-format
+msgid "%d active"
+msgid_plural "%d active"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of plugins that will be installed.
+#: includes/onboarding/assets/dist/install-demo.js:3
+#: includes/onboarding/assets/dist/setup-wizard.js:3
 #: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:894
-#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:1361
+#, js-format
+msgid "%d to install"
+msgid_plural "%d to install"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of installed plugins that will be activated.
+#: includes/onboarding/assets/dist/install-demo.js:4
+#: includes/onboarding/assets/dist/setup-wizard.js:4
+#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:899
+#, js-format
+msgid "%d to activate"
+msgid_plural "%d to activate"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of plugins that need the OceanWP Pro Bundle.
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
+#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:904
+#, js-format
+msgid "%d needs Pro"
+msgid_plural "%d need Pro"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
+#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:936
+#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:1418
 msgid "Other"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
-#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:900
-#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:1025
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
+#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:942
+#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:1070
 msgid "Downloading..."
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
-#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:901
-#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:1026
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
+#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:943
+#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:1071
 msgid "Activating..."
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
-#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:902
-#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:1027
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
+#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:944
+#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:1072
 msgid "Checking..."
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
-#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:903
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
+#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:945
 msgid "Status unavailable"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
-#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:904
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
+#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:946
 msgid "Requires Pro Bundle"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
-#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:905
-#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:1024
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
+#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:947
+#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:1069
 msgid "Installed · Inactive"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
-#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:907
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
+#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:949
 msgid "Will be installed"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
-#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:908
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
+#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:950
 msgid "Skipped"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
-#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:952
-#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:1048
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
+#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:994
+#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:1093
 msgid "Include"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
-#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:967
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
+#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:1009
 msgid "Get this plugin with OceanWP Pro Bundle"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
-#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:978
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
+#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:1019
 msgid "Required plugin status summary"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
-#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:979
-msgid "active"
-msgstr ""
-
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
-#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:980
-msgid "to install"
-msgstr ""
-
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
-#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:981
-msgid "needs Pro"
-msgstr ""
-
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
-#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:986
-#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:987
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
+#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:1022
+#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:1023
 msgid "Needs your attention"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
-#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:1000
-#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:1001
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
+#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:1036
+#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:1037
+#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:1120
+#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:1121
 msgid "Already active"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
-#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:1065
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
+#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:1110
+msgid "Recommended plugin status summary"
+msgstr ""
+
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
+#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:1114
 msgid "Popular Essentials for Growth"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
-#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:1065
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
+#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:1114
 msgid "SEO, forms, consent, AI, analytics, and more."
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
-#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:1066
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
+#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:1115
 msgid "OceanWP Add-ons"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
-#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:1066
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
+#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:1115
 msgid "Free extensions built to work with your theme."
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
-#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:1451
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/install-demo.js:6
+#: includes/onboarding/assets/dist/setup-wizard.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:6
+#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:1508
 #: includes/onboarding/oe-sw-src/app/modal/modules/cleanup.js:188
 #: includes/onboarding/oe-sw-src/app/modal/modules/colors.js:235
-#: includes/onboarding/oe-sw-src/app/modal/modules/consent.jsx:103
+#: includes/onboarding/oe-sw-src/app/modal/modules/consent.jsx:134
 #: includes/onboarding/oe-sw-src/app/modal/modules/data-import.jsx:220
 #: includes/onboarding/oe-sw-src/app/modal/modules/logo.js:96
 #: includes/onboarding/oe-sw-src/app/modal/modules/newsletter.jsx:188
@@ -9891,9 +9944,9 @@ msgstr ""
 msgid "Go back"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
-#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:1461
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
+#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:1518
 #: includes/onboarding/oe-sw-src/app/modal/modules/cleanup.js:200
 #: includes/onboarding/oe-sw-src/app/modal/modules/colors.js:247
 #: includes/onboarding/oe-sw-src/app/modal/modules/logo.js:108
@@ -9902,9 +9955,11 @@ msgstr ""
 msgid "Skip this step"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
-#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:1469
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/install-demo.js:6
+#: includes/onboarding/assets/dist/setup-wizard.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:6
+#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:1526
 #: includes/onboarding/oe-sw-src/app/modal/existing/cleanup.js:74
 #: includes/onboarding/oe-sw-src/app/modal/modules/cleanup.js:118
 #: includes/onboarding/oe-sw-src/app/modal/modules/cleanup.js:207
@@ -9918,62 +9973,62 @@ msgstr ""
 msgid "Continue"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
-#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:1480
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
+#: includes/onboarding/oe-sw-src/app/components/plugin-installer/index.js:1537
 msgid "Install & Activate"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/cleanup.js:70
 msgid "Install and activate the Child Theme"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/cleanup.js:74
 msgid "Activate Child Theme"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/cleanup.js:76
 msgid "Child Theme Active"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/cleanup.js:87
 msgid "Preparing your website for magic"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/cleanup.js:95
 msgid "Don't close or refresh this window"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/cleanup.js:101
 msgid "Victory!"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/cleanup.js:109
 msgid "Now it's time for the magic part"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/cleanup.js:124
 msgid "Let's prepare your website for the template import"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/existing/cleanup.js:39
 #: includes/onboarding/oe-sw-src/app/modal/existing/cleanup.js:81
 #: includes/onboarding/oe-sw-src/app/modal/modules/cleanup.js:132
@@ -9981,81 +10036,81 @@ msgstr ""
 msgid "Clean Install"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/cleanup.js:137
 msgid "Website templates work best on clean installations. These are the changes we're going to make:"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/cleanup.js:141
 msgid "Delete existing Pages (WP dashboard > Pages)"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/cleanup.js:142
 msgid "Delete existing Menus (WP dashboard > Appearance > Menus)"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/cleanup.js:143
 msgid "Reset theme Customizer settings"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/cleanup.js:144
 msgid "Disable all plugins except the necessary ones"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/existing/cleanup.js:48
 #: includes/onboarding/oe-sw-src/app/modal/modules/cleanup.js:149
 msgid "Additional Cleanup"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/cleanup.js:154
 msgid "Select additional content you want to remove (optional):"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/cleanup.js:162
 msgid "Posts (WP dashboard > Posts)"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/cleanup.js:163
 msgid "Media Library files (WP dashboard > Media > Library)"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/cleanup.js:173
 msgid "This step will install and activate the Child Theme (optional). Select this option only if you are planning to make source code changes to the OceanWP parent theme. Otherwise, you can skip this:"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/cleanup.js:231
 msgid "<strong>Important</strong>: This action will delete the default website content, reset the Customizer, and disable unnecessary plugins. This action will also remove the optional selected Additional Content choices (if any), and install and activate the Child Theme on your website (if selected). Click <strong>Proceed with Clean Install</strong> to perform the website content cleanup action and continue."
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/cleanup.js:237
 msgid "If you're unsure about this step, click <strong>Cancel</strong>, perform a full website backup, then <strong>Launch the Setup Wizard</strong> again when you're ready."
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/index copy.js:176
 #: includes/onboarding/oe-sw-src/app/modal/existing/cleanup.js:89
 #: includes/onboarding/oe-sw-src/app/modal/modules/cleanup.js:249
@@ -10064,43 +10119,43 @@ msgstr ""
 msgid "Cancel"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/existing/cleanup.js:98
 #: includes/onboarding/oe-sw-src/app/modal/modules/cleanup.js:259
 msgid "Proceed with Clean Install"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/site-type.js:11
 msgid "Tell us about your current website"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/site-type.js:14
 msgid "We will tailor the next steps to your site, so you only see what you need."
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/view-templates.js:152
 #: includes/onboarding/oe-sw-src/app/modal/modules/view-templates copy.js:100
 #: includes/onboarding/oe-sw-src/app/modal/sync-templates.js:17
 msgid "Error parsing the JSON data"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/view-templates.js:165
 #: includes/onboarding/oe-sw-src/app/modal/modules/view-templates copy.js:113
 #: includes/onboarding/oe-sw-src/app/modal/sync-templates.js:28
 msgid "No templates found"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/view-templates.js:169
 #: includes/onboarding/oe-sw-src/app/modal/modules/view-templates.js:174
 #: includes/onboarding/oe-sw-src/app/modal/modules/view-templates copy.js:117
@@ -10110,1048 +10165,1094 @@ msgstr ""
 msgid "Error fetching templates"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/setup-choices.js:43
 msgid "<strong>Save time on design</strong>. Start with a professionally pre-designed full site template. Easily customize and personalize every detail to fit your unique needs."
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/setup-choices.js:46
 msgid "Design using a site template"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/setup-choices.js:54
 msgid "From Scratch"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/setup-choices.js:55
 msgid "Build pages and create content based on a pre-made design of your own or by following a tutorial."
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/setup-choices.js:56
 msgid "Design site from scratch"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/setup-choices.js:66
 msgid "How do you want to design your website?"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/view-templates.js:229
 msgid "What are you building today?"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/view-templates.js:233
 msgid "Start with a design made for your industry."
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/view-templates.js:234
 msgid "Pick a template. Make it yours."
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/view-templates.js:241
 #: includes/onboarding/oe-sw-src/app/modal/modules/view-templates.js:242
 msgid "Search by name or keyword"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/view-templates.js:259
 msgid "Filter templates by category"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/view-templates.js:367
 #: includes/onboarding/oe-sw-src/app/modal/modules/view-templates copy.js:435
 msgid "Royalty-Free"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/view-templates.js:379
 #: includes/onboarding/oe-sw-src/app/modal/modules/view-templates copy.js:447
 msgid "Free"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/view-templates.js:416
 #: includes/onboarding/oe-sw-src/app/modal/modules/view-templates copy.js:484
 msgid "Pro"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/view-templates.js:450
 #: includes/onboarding/oe-sw-src/app/modal/modules/view-templates copy.js:528
 msgid "Import Template"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/view-templates.js:479
 msgid "Close upgrade message"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/view-templates.js:486
 msgid "Rated 4.9 out of 5 from 5700+ reviews"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/view-templates.js:488
 msgid "4.9/5 from 5700+ reviews"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/view-templates.js:492
 #: includes/post-settings/assets/index.js:1
 #: includes/post-settings/oe-ps-src/sidebar/upsell/index.js:31
 msgid "OceanWP Pro Bundle"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/view-templates.js:496
 msgid "Unlock every premium website template in the library"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/view-templates.js:500
 msgid "Import a complete, ready-made website template in one click: pages, posts, layouts, and demo content included. No designer needed."
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/view-templates.js:506
 msgid "All 200+ premium full website templates"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/view-templates.js:510
 msgid "Premium extensions and features: Sticky Header and Footer, Popup Builder, Custom Post Types, Sections Library for Elementor, custom widgets for Elementor, Popup Login, and more."
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/view-templates.js:514
 msgid "Dedicated customer support"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/view-templates.js:520
 msgid "Get the OceanWP Pro Bundle"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/view-templates.js:526
 msgid "14-day no-questions-asked money-back guarantee"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/selected-templates.jsx:89
 msgid "Your new website starts here"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/selected-templates.jsx:113
 #, js-format
 msgid "%s: Pro Template"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/selected-templates.jsx:116
 msgid "This template is a part of the OceanWP Pro Bundle. Unlock it to import every available page, layout and piece of demo content in one click, plus every other premium template, extensions, and features in the library."
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/selected-templates.jsx:120
 #: includes/onboarding/oe-sw-src/app/modal/modules/selected-templates.jsx:160
 #: includes/onboarding/oe-sw-src/app/modal/modules/view-templates copy.js:555
 msgid "Get OceanWP Pro Bundle"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/selected-templates.jsx:123
 msgid "Already have the Pro Bundle?"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/selected-templates.jsx:126
 msgid "Set Up Pro Plugins"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/selected-templates.jsx:139
 msgid "Import this website template and get every available page, layout and piece of demo content in one click. Then simply swap in your own text and images, and you're ready to launch, free."
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/selected-templates.jsx:152
 msgid "Import this template"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/selected-templates.jsx:157
 msgid "Want more designs and features?"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/get-plugins.js:16
 msgid "Error parsing plugin JSON data"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/get-plugins.js:28
 msgid "Invalid plugin list response format"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/get-plugins.js:31
 msgid "Error fetching plugins"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
-#: includes/onboarding/oe-sw-src/app/modal/modules/required-plugins.jsx:38
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
+#: includes/onboarding/oe-sw-src/app/modal/modules/required-plugins.jsx:58
 msgid "These plugins make your new site look and work exactly like the original website demo. We'll install and activate the ones you select."
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
+#: includes/onboarding/oe-sw-src/app/modal/modules/required-plugins.jsx:61
+msgid "Plugins marked \"Requires Pro Bundle\" come with OceanWP Pro: the template imports without them, but the parts they power are left out."
+msgstr ""
+
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/site-title.js:49
 msgid "Make it yours"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/site-title.js:55
 msgid "Site Title"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/site-title.js:65
 msgid "Tagline"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/site-title.js:76
 msgid "Site icon"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/site-title.js:77
 msgid "Upload site icon"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/site-title.js:88
 msgid "Add your site's name, tagline and icon. You can change these anytime in the Customizer or WordPress General settings."
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/logo.js:44
 msgid "Add your logo"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/logo.js:52
 msgid "Upload logo"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/logo.js:65
 msgid "Upload retina logo"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/logo.js:77
 msgid "Mobile Logo"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/logo.js:78
 msgid "Upload mobile logo"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/logo.js:89
 msgid "Upload your logo for the site header. You can change it anytime in the Customizer."
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/colors.js:12
 msgid "Garden Tulips"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/colors.js:22
 msgid "Summer Beach"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/colors.js:27
 msgid "Party Lights"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/colors.js:32
 msgid "Autumn Feast"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/colors.js:37
 msgid "Hello Winter"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/colors.js:42
 msgid "Mountain Road"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/colors.js:47
 msgid "Ocean Sunrise"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/colors.js:52
 msgid "Wild Berries"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/colors.js:57
 msgid "Fruit Slushy"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/colors.js:62
 msgid "Cocktail Night"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/colors.js:67
 msgid "Nebula Ultra"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/colors.js:158
 msgid "Choose your colors"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/colors.js:165
 msgid "Select a custom color palette or use template's default"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/install-demo.js:6
+#: includes/onboarding/assets/dist/setup-wizard.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:6
 #: includes/onboarding/oe-sw-src/app/modal/modules/colors.js:217
 #: includes/onboarding/oe-sw-src/app/modal/modules/typography.jsx:338
 #: includes/onboarding/oe-sw-src/app/modal/modules/upgrade-to-pro.jsx:47
 msgid "Or"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/colors.js:223
 msgid "Use default website demo template colors"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/colors.js:228
 msgid "Keep the template's default colors or try a different palette. You can fine-tune every color later in the Customizer."
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/typography.jsx:297
 msgid "Choose your fonts"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/typography.jsx:303
 msgid "Select a custom typography pairing or use template's default"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/typography.jsx:344
 msgid "Use default website demo template typography"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/typography.jsx:349
 msgid "Keep the template's default fonts or try a different pairing for Headings and Body text. You can change them anytime in the Customizer."
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/newsletter.jsx:115
 msgid "Before you go"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/newsletter.jsx:120
 msgid "Get tips, freebies and a chance to win"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/newsletter.jsx:122
 msgid "Get tips, updates and member perks"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/newsletter.jsx:129
 msgid "Join our newsletter for a chance to win a free Pro license, plus exclusive discounts, and helpful WordPress tips. No spam, unsubscribe anytime."
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/newsletter.jsx:131
 msgid "Join our newsletter for exclusive discounts, early news on new updates and features, and tips on how to get the most out of OceanWP. No spam, unsubscribe anytime."
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/newsletter.jsx:148
 msgid "Add your email address here to subscribe"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/newsletter.jsx:71
 msgid "Please enter a valid email address."
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/newsletter.jsx:97
 msgid "Subscribed successfully."
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/newsletter.jsx:99
 msgid "Subscription failed."
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/newsletter.jsx:104
 msgid "Connection failed. Please try again."
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/newsletter.jsx:159
 msgid "Subscribing..."
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/newsletter.jsx:159
 msgid "Subscribe Now"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/newsletter.jsx:181
 msgid "Continue to my site"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/final.jsx:23
 msgid "Your website is ready!"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/final.jsx:39
 msgid "View your website"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/optional-plugins.jsx:15
 msgid "All in One SEO"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/optional-plugins.jsx:17
 msgid "Improve search visibility with practical SEO tools and guidance."
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/optional-plugins.jsx:20
 msgid "WPConsent"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/optional-plugins.jsx:22
 msgid "Manage cookie consent and privacy choices on your website."
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/optional-plugins.jsx:25
 msgid "Duplicator"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/optional-plugins.jsx:27
 msgid "Create backups and move or migrate your WordPress site."
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/optional-plugins.jsx:30
 msgid "WPForms Lite"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/optional-plugins.jsx:32
 msgid "Build contact forms, surveys, and other forms with ease."
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/optional-plugins.jsx:35
 msgid "OptinMonster"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/optional-plugins.jsx:37
 msgid "Create opt-in campaigns to grow your audience and leads."
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/optional-plugins.jsx:40
 msgid "MonsterInsights"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/optional-plugins.jsx:42
 msgid "See useful Google Analytics reports inside WordPress."
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/optional-plugins.jsx:45
 msgid "WP Mail SMTP"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/optional-plugins.jsx:47
 msgid "Help WordPress emails reach inboxes more reliably."
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/optional-plugins.jsx:50
 msgid "WPVibe"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/optional-plugins.jsx:52
 msgid "Connect WordPress with supported AI assistants using MCP."
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/optional-plugins.jsx:86
 msgid "Show your latest posts in a responsive slider."
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/optional-plugins.jsx:101
 msgid "Recommended Plugins"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/optional-plugins.jsx:105
 msgid "Free, optional plugins that add useful and amazing features to your new site. Select any you like. You can always add or remove them later."
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/data-import.jsx:127
 msgid "Site content"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/data-import.jsx:130
 msgid "Available pages, blog posts, menus, custom templates, media and other content from the selected demo template."
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/data-import.jsx:133
 msgid "Customizer styling"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/data-import.jsx:136
 msgid "Theme Customizer settings: header, footer, layouts, and other design settings that make your site look like the selected demo template."
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/data-import.jsx:142
 msgid "Widgets for the demo's widget areas, including sidebars and footer sections."
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/data-import.jsx:145
 msgid "Contact form"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/data-import.jsx:148
 msgid "A sample contact form for the selected template, powered by WPForms Lite."
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/data-import.jsx:167
 msgid "Choose what to import"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/data-import.jsx:171
 msgid "Everything is selected so your site matches the original site demo template."
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/data-import.jsx:172
 msgid "Uncheck anything you don't need."
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/consent.jsx:11
 msgid "About this template's images"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/consent.jsx:13
 msgid "I understand that placeholder images will be imported and that I should replace any imported images with my own"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/consent.jsx:14
 msgid "Images in the selected demo template are copyrighted, so we'll import placeholder images in their place. You can replace them with your own anytime."
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/consent.jsx:17
 msgid "Your site settings and content"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/consent.jsx:19
 msgid "I understand that my theme settings may be replaced, and new content added"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
 #: includes/onboarding/oe-sw-src/app/modal/modules/consent.jsx:20
 msgid "Based on your selections in the previous step, your current theme settings will be replaced with the demo template's, and new site content will be added."
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
-#: includes/onboarding/oe-sw-src/app/modal/modules/consent.jsx:58
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
+#: includes/onboarding/oe-sw-src/app/modal/modules/consent.jsx:53
+msgid "About this template's Pro plugins"
+msgstr ""
+
+#: includes/onboarding/assets/dist/install-demo.js:5
+#: includes/onboarding/assets/dist/setup-wizard.js:5
+#: includes/onboarding/oe-sw-src/app/modal/modules/consent.jsx:55
+msgid "I understand that the parts of the template powered by these Pro plugins will be left out"
+msgstr ""
+
+#. translators: %s: comma-separated list of plugin names, for example "Sticky Header, Elementor Widgets".
+#: includes/onboarding/assets/dist/install-demo.js:6
+#: includes/onboarding/assets/dist/setup-wizard.js:6
+#: includes/onboarding/oe-sw-src/app/modal/modules/consent.jsx:60
+#, js-format
+msgid "This template uses plugins that come with the OceanWP Pro Bundle and are not on your site: %s. The template imports without them, but the parts they power are left out."
+msgstr ""
+
+#: includes/onboarding/assets/dist/install-demo.js:6
+#: includes/onboarding/assets/dist/setup-wizard.js:6
+#: includes/onboarding/oe-sw-src/app/modal/modules/consent.jsx:64
+msgid "Not ready to upgrade? You can use any other plugins you like to add those features instead."
+msgstr ""
+
+#: includes/onboarding/assets/dist/install-demo.js:6
+#: includes/onboarding/assets/dist/setup-wizard.js:6
+#: includes/onboarding/oe-sw-src/app/modal/modules/consent.jsx:67
+msgid "See Pro Bundle pricing"
+msgstr ""
+
+#: includes/onboarding/assets/dist/install-demo.js:6
+#: includes/onboarding/assets/dist/setup-wizard.js:6
+#: includes/onboarding/oe-sw-src/app/modal/modules/consent.jsx:68
+msgid "(opens in a new tab)"
+msgstr ""
+
+#: includes/onboarding/assets/dist/install-demo.js:6
+#: includes/onboarding/assets/dist/setup-wizard.js:6
+#: includes/onboarding/oe-sw-src/app/modal/modules/consent.jsx:89
 msgid "Ready to build your website?"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
-#: includes/onboarding/oe-sw-src/app/modal/modules/consent.jsx:94
+#: includes/onboarding/assets/dist/install-demo.js:6
+#: includes/onboarding/assets/dist/setup-wizard.js:6
+#: includes/onboarding/oe-sw-src/app/modal/modules/consent.jsx:125
 msgid "Build My Website"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:6
+#: includes/onboarding/assets/dist/setup-wizard.js:6
 #: includes/onboarding/oe-sw-src/app/modal/modules/importing-data.jsx:16
 msgid "Importing site content"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:6
+#: includes/onboarding/assets/dist/setup-wizard.js:6
 #: includes/onboarding/oe-sw-src/app/modal/modules/importing-data.jsx:17
 msgid "Applying Customizer styling"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:6
+#: includes/onboarding/assets/dist/setup-wizard.js:6
 #: includes/onboarding/oe-sw-src/app/modal/modules/importing-data.jsx:18
 msgid "Importing widgets"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:6
+#: includes/onboarding/assets/dist/setup-wizard.js:6
 #: includes/onboarding/oe-sw-src/app/modal/modules/importing-data.jsx:19
 msgid "Setting up the contact form"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:6
+#: includes/onboarding/assets/dist/setup-wizard.js:6
 #: includes/onboarding/oe-sw-src/app/modal/modules/importing-data.jsx:28
 msgid "Configuring pages, menus and site settings"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:6
+#: includes/onboarding/assets/dist/setup-wizard.js:6
 #: includes/onboarding/oe-sw-src/app/modal/modules/importing-data.jsx:29
 msgid "Saving your website settings"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:6
+#: includes/onboarding/assets/dist/setup-wizard.js:6
 #: includes/onboarding/oe-sw-src/app/modal/modules/importing-data.jsx:30
 msgid "Finishing setup"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:6
+#: includes/onboarding/assets/dist/setup-wizard.js:6
 #: includes/onboarding/oe-sw-src/app/modal/modules/importing-data.jsx:41
 msgid "Preparing your website"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:6
+#: includes/onboarding/assets/dist/setup-wizard.js:6
 #: includes/onboarding/oe-sw-src/app/modal/modules/importing-data.jsx:86
 #: includes/onboarding/oe-sw-src/app/modal/modules/importing-data copy.jsx:110
 msgid "Finalization failed!"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:6
+#: includes/onboarding/assets/dist/setup-wizard.js:6
 #: includes/onboarding/oe-sw-src/app/modal/modules/importing-data.jsx:97
 msgid "Failed to save settings"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:6
+#: includes/onboarding/assets/dist/setup-wizard.js:6
 #: includes/onboarding/oe-sw-src/app/modal/modules/importing-data.jsx:101
 msgid "Saving settings timed out"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:6
+#: includes/onboarding/assets/dist/setup-wizard.js:6
 #: includes/onboarding/oe-sw-src/app/modal/modules/importing-data.jsx:113
 msgid "Failed to complete setup"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:6
+#: includes/onboarding/assets/dist/setup-wizard.js:6
 #: includes/onboarding/oe-sw-src/app/modal/modules/importing-data.jsx:152
 #: includes/onboarding/oe-sw-src/app/modal/modules/importing-data copy.jsx:252
 msgid "An error occurred during the import process."
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:6
+#: includes/onboarding/assets/dist/setup-wizard.js:6
 #: includes/onboarding/oe-sw-src/app/modal/modules/importing-data.jsx:167
 msgid "Building your website"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:6
+#: includes/onboarding/assets/dist/setup-wizard.js:6
 #: includes/onboarding/oe-sw-src/app/modal/modules/importing-data.jsx:174
 #, js-format
 msgid "Step %1$d of %2$d"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:6
+#: includes/onboarding/assets/dist/setup-wizard.js:6
 #: includes/onboarding/oe-sw-src/app/modal/modules/importing-data.jsx:175
 #, js-format
 msgid "%d%% completed"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:6
+#: includes/onboarding/assets/dist/setup-wizard.js:6
 #: includes/onboarding/oe-sw-src/app/modal/modules/importing-data.jsx:180
 msgid "Import steps completed"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:6
+#: includes/onboarding/assets/dist/setup-wizard.js:6
 #: includes/onboarding/oe-sw-src/app/modal/modules/importing-data.jsx:184
 #, js-format
 msgid "%1$d of %2$d steps completed"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:6
+#: includes/onboarding/assets/dist/setup-wizard.js:6
 #: includes/onboarding/oe-sw-src/app/modal/modules/importing-data.jsx:199
 msgid "Done"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:6
+#: includes/onboarding/assets/dist/setup-wizard.js:6
 #: includes/onboarding/oe-sw-src/app/modal/modules/importing-data.jsx:213
 msgid "Please keep this window open. This usually takes 1-3 minutes."
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:6
+#: includes/onboarding/assets/dist/setup-wizard.js:6
 #: includes/onboarding/oe-sw-src/app/modal/modules/importing-data.jsx:214
 msgid "Some steps can take longer depending on your server, website configuration, and template size."
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:6
+#: includes/onboarding/assets/dist/setup-wizard.js:6
 #: includes/onboarding/oe-sw-src/app/modal/modules/import-status.jsx:33
 msgid "Template imported successfully!"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:6
+#: includes/onboarding/assets/dist/setup-wizard.js:6
 #: includes/onboarding/oe-sw-src/app/modal/modules/import-status.jsx:44
 #, js-format
 msgid "%s template was imported successfully."
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:6
+#: includes/onboarding/assets/dist/setup-wizard.js:6
 #: includes/onboarding/oe-sw-src/app/modal/modules/import-status.jsx:45
 msgid "Your selected template was imported successfully."
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:6
+#: includes/onboarding/assets/dist/setup-wizard.js:6
 #: includes/onboarding/oe-sw-src/app/modal/modules/import-status.jsx:47
 msgid "Before you see your site, we have some quick extras to share with you."
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:6
+#: includes/onboarding/assets/dist/setup-wizard.js:6
 #: includes/onboarding/oe-sw-src/app/modal/modules/import-status.jsx:65
 msgid "The import couldn't be completed"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:6
+#: includes/onboarding/assets/dist/setup-wizard.js:6
 #: includes/onboarding/oe-sw-src/app/modal/modules/import-status.jsx:74
 msgid "Something stopped the template import before it finished. Some content may already have been added to your site. Open a support ticket or email us at "
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:6
+#: includes/onboarding/assets/dist/setup-wizard.js:6
 #: includes/onboarding/oe-sw-src/app/modal/modules/import-status.jsx:76
 msgid ", and we'll help you get it sorted."
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:6
+#: includes/onboarding/assets/dist/setup-wizard.js:6
 #: includes/onboarding/oe-sw-src/app/modal/modules/import-status.jsx:86
 #: includes/onboarding/oe-sw-src/app/modal/modules/import-status.jsx:133
 msgid "Open a support ticket"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:6
+#: includes/onboarding/assets/dist/setup-wizard.js:6
 #: includes/onboarding/oe-sw-src/app/modal/modules/import-status.jsx:112
 msgid "We couldn't confirm the import"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:6
+#: includes/onboarding/assets/dist/setup-wizard.js:6
 #: includes/onboarding/oe-sw-src/app/modal/modules/import-status.jsx:121
 msgid "The import stopped responding before we could check that it finished. Your site may be fully or partially set up. Open a support ticket or email us at "
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:6
+#: includes/onboarding/assets/dist/setup-wizard.js:6
 #: includes/onboarding/oe-sw-src/app/modal/modules/import-status.jsx:123
 msgid ", and we'll examine your website and help you sort things out if needed."
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:6
+#: includes/onboarding/assets/dist/setup-wizard.js:6
 #: includes/onboarding/oe-sw-src/app/modal/modules/upgrade-to-pro.jsx:25
 msgid "A welcome gift for you"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:6
+#: includes/onboarding/assets/dist/setup-wizard.js:6
 #: includes/onboarding/oe-sw-src/app/modal/modules/upgrade-to-pro.jsx:36
 msgid "A special price on the OceanWP Pro Bundle"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:6
+#: includes/onboarding/assets/dist/setup-wizard.js:6
 #: includes/onboarding/oe-sw-src/app/modal/modules/upgrade-to-pro.jsx:40
 msgid "Unlock premium templates, features, dedicated support and more for less. This exclusive discount is only available here, in the template importer."
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:6
+#: includes/onboarding/assets/dist/setup-wizard.js:6
 #: includes/onboarding/oe-sw-src/app/modal/modules/upgrade-to-pro.jsx:44
 msgid "Reveal my discount"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:6
+#: includes/onboarding/assets/dist/setup-wizard.js:6
 #: includes/onboarding/oe-sw-src/app/modal/modules/upgrade-to-pro.jsx:53
 msgid "No thanks, continue"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:6
+#: includes/onboarding/assets/dist/setup-wizard.js:6
 #: includes/onboarding/oe-sw-src/app/modal/canvas.js:148
 #: includes/onboarding/oe-sw-src/app/modal/steps/regular-import.js:29
 msgid "Existing Website"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:6
+#: includes/onboarding/assets/dist/setup-wizard.js:6
 #: includes/onboarding/oe-sw-src/app/modal/canvas.js:149
 #: includes/onboarding/oe-sw-src/app/modal/steps/regular-import.js:30
 msgid "I have an established website with relevant content I may want to keep."
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:6
+#: includes/onboarding/assets/dist/setup-wizard.js:6
 #: includes/onboarding/oe-sw-src/app/modal/canvas.js:150
 #: includes/onboarding/oe-sw-src/app/modal/steps/regular-import.js:31
 msgid "Set up Existing Site"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:6
+#: includes/onboarding/assets/dist/setup-wizard.js:6
 #: includes/onboarding/oe-sw-src/app/modal/canvas.js:140
 #: includes/onboarding/oe-sw-src/app/modal/steps/regular-import.js:37
 msgid "New Website"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:6
+#: includes/onboarding/assets/dist/setup-wizard.js:6
 #: includes/onboarding/oe-sw-src/app/modal/canvas.js:141
 #: includes/onboarding/oe-sw-src/app/modal/steps/regular-import.js:38
 msgid "I have a brand new WordPress installation and/or my website contains irrelevant or sample content only."
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:6
+#: includes/onboarding/assets/dist/setup-wizard.js:6
 #: includes/onboarding/oe-sw-src/app/modal/canvas.js:142
 #: includes/onboarding/oe-sw-src/app/modal/steps/regular-import.js:39
 msgid "Set up New Site"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:6
+#: includes/onboarding/assets/dist/setup-wizard.js:6
 #: includes/onboarding/oe-sw-src/app/modal/header.jsx:112
 #: includes/onboarding/oe-sw-src/app/modal/header.jsx:118
 msgid "Sync the templates library"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:6
+#: includes/onboarding/assets/dist/setup-wizard.js:6
 #: includes/onboarding/oe-sw-src/app/modal/header.jsx:123
 msgid "Select Builder"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:6
+#: includes/onboarding/assets/dist/setup-wizard.js:6
 #: includes/onboarding/oe-sw-src/app/modal/header.jsx:151
 msgid "Exit the Setup Wizard"
 msgstr ""
 
-#: includes/onboarding/assets/dist/install-demo.js:1
-#: includes/onboarding/assets/dist/setup-wizard.js:1
+#: includes/onboarding/assets/dist/install-demo.js:6
+#: includes/onboarding/assets/dist/setup-wizard.js:6
 #: includes/onboarding/oe-sw-src/app/modal/header.jsx:156
 msgid "Exit"
 msgstr ""

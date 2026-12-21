@@ -273,12 +273,21 @@ class Ocean_Extra_Plugin_Installer {
 			wp_die( __( 'Sorry, you are not allowed to install plugins on this site.', 'ocean-extra' ) );
 		}
 
-		$nonce 	= $_POST["nonce"];
-		$plugin = $_POST["plugin"];
+		$nonce 	= isset( $_POST["nonce"] ) ? sanitize_text_field( wp_unslash( $_POST["nonce"] ) ) : '';
+		$plugin = self::get_posted_plugin_slug();
 
 		// Check our nonce, if they don't match then bounce!
 		if ( ! wp_verify_nonce( $nonce, 'oe_installer_nonce' ) ) {
 			wp_die( __( 'Error - unable to verify nonce, please try again.', 'ocean-extra') );
+		}
+
+		if ( '' === $plugin ) {
+			wp_send_json(
+				array(
+					'status' => 'failed',
+					'msg'    => __( 'Invalid plugin.', 'ocean-extra' ),
+				)
+			);
 		}
 
 		// Include required libs for installation
@@ -340,12 +349,21 @@ class Ocean_Extra_Plugin_Installer {
 			wp_die( __( 'Sorry, you are not allowed to activate plugins on this site.', 'ocean-extra' ) );
 		}
 
-		$nonce 	= $_POST["nonce"];
-		$plugin = $_POST["plugin"];
+		$nonce 	= isset( $_POST["nonce"] ) ? sanitize_text_field( wp_unslash( $_POST["nonce"] ) ) : '';
+		$plugin = self::get_posted_plugin_slug();
 
 		// Check our nonce, if they don't match then bounce!
 		if ( ! wp_verify_nonce( $nonce, 'oe_installer_nonce' ) ) {
 			die( __( 'Error - unable to verify nonce, please try again.', 'ocean-extra' ) );
+		}
+
+		if ( '' === $plugin ) {
+			wp_send_json(
+				array(
+					'status' => 'failed',
+					'msg'    => __( 'Invalid plugin.', 'ocean-extra' ),
+				)
+			);
 		}
 
 
@@ -408,12 +426,21 @@ class Ocean_Extra_Plugin_Installer {
 			wp_die( __( 'Sorry, you are not allowed to activate plugins on this site.', 'ocean-extra' ) );
 		}
 
-		$nonce 	= $_POST["nonce"];
-		$plugin = $_POST["plugin"];
+		$nonce 	= isset( $_POST["nonce"] ) ? sanitize_text_field( wp_unslash( $_POST["nonce"] ) ) : '';
+		$plugin = self::get_posted_plugin_slug();
 
 		// Check our nonce, if they don't match then bounce!
 		if ( ! wp_verify_nonce( $nonce, 'oe_installer_nonce' ) ) {
 			die( __( 'Error - unable to verify nonce, please try again.', 'ocean-extra' ) );
+		}
+
+		if ( '' === $plugin ) {
+			wp_send_json(
+				array(
+					'status' => 'failed',
+					'msg'    => __( 'Invalid plugin.', 'ocean-extra' ),
+				)
+			);
 		}
 
 
@@ -447,6 +474,27 @@ class Ocean_Extra_Plugin_Installer {
 
 		wp_send_json( $json );
 
+	}
+
+	/**
+	 * The plugin slug posted to the AJAX actions: unslashed and sanitized, and only
+	 * a folder name (letters, digits, dots, dashes and underscores, starting with a
+	 * letter or digit, no ".."). Anything else, an array too, gives an empty string.
+	 *
+	 * @return string
+	 */
+	public static function get_posted_plugin_slug() {
+		if ( ! isset( $_POST['plugin'] ) || ! is_string( $_POST['plugin'] ) ) {
+			return '';
+		}
+
+		$slug = sanitize_text_field( wp_unslash( $_POST['plugin'] ) );
+
+		if ( ! preg_match( '/^[A-Za-z0-9][A-Za-z0-9._-]*$/', $slug ) || false !== strpos( $slug, '..' ) ) {
+			return '';
+		}
+
+		return $slug;
 	}
 
 	/**

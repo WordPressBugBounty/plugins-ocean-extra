@@ -50,6 +50,9 @@ if ( ! class_exists( 'OceanWP_Post_Settings_Output' ) ) {
 		 */
 		public function __construct() {
 
+			// Every request, so the time is set before a page is saved with this version.
+			self::remember_menu_typo_breakpoints();
+
 			// Load fonts.
 			add_action( 'wp_enqueue_scripts', array( $this, 'load_fonts' ) );
 
@@ -423,8 +426,10 @@ if ( ! class_exists( 'OceanWP_Post_Settings_Output' ) ) {
 
 				// Generate image URL if using ID
 				if ( is_numeric( $logo_url ) ) {
-					$logo_url = wp_get_attachment_image_src( $logo_url, 'full' );
-					$logo_url = $logo_url[0];
+					$image = wp_get_attachment_image_src( $logo_url, 'full' );
+
+					// A deleted image gives no retina logo on this page, as before, without a warning.
+					$logo_url = $image ? $image[0] : '';
 				}
 			}
 
@@ -991,6 +996,66 @@ if ( ! class_exists( 'OceanWP_Post_Settings_Output' ) ) {
 		}
 
 		/**
+		 * Option: when this site first ran Ocean Extra with valid tablet and mobile media queries
+		 * for the page menu typography (a Unix time).
+		 *
+		 * @since 2.7.0
+		 */
+		const MENU_TYPO_BREAKPOINTS_OPTION = 'oe_menu_typo_breakpoints_since';
+
+		/**
+		 * Remembers when this site first ran this version, before any page can be saved with it.
+		 *
+		 * @since 2.7.0
+		 */
+		public static function remember_menu_typo_breakpoints() {
+			if ( false === get_option( self::MENU_TYPO_BREAKPOINTS_OPTION ) ) {
+				add_option( self::MENU_TYPO_BREAKPOINTS_OPTION, time() );
+			}
+		}
+
+		/**
+		 * Whether a page's tablet and mobile menu typography applies.
+		 *
+		 * Before 2.7.0, it was printed in media queries that browsers ignore ("768x",
+		 * "480x"), so sizes saved back then never showed. Pages saved before this version keep
+		 * looking the same; the sizes apply once the page is saved again.
+		 *
+		 * @since 2.7.0
+		 *
+		 * @param int $post_id Post ID.
+		 * @return bool
+		 */
+		public static function menu_typo_breakpoints_apply( $post_id ) {
+			$since = (int) get_option( self::MENU_TYPO_BREAKPOINTS_OPTION );
+			$saved = get_post_field( 'post_modified_gmt', $post_id );
+
+			if ( ! $since || ! $saved ) {
+				return false;
+			}
+
+			// An empty date (0000-00-00) gives a time long before $since.
+			$saved = strtotime( $saved . ' UTC' );
+
+			return false !== $saved && $saved >= $since;
+		}
+
+		/**
+		 * A menu typography length for CSS, from a value cleaned by ops_sanitize_css_length().
+		 * A value saved with its unit (the classic editor's text fields) keeps it; a number
+		 * gets the unit from its unit meta.
+		 *
+		 * @since 2.7.0
+		 *
+		 * @param string $value Cleaned meta value.
+		 * @param string $unit  Unit for a number.
+		 * @return string
+		 */
+		private static function menu_typo_length( $value, $unit ) {
+			return is_numeric( $value ) ? $value . $unit : $value;
+		}
+
+		/**
 		 * Get CSS
 		 */
 		public static function head_css( $output ) {
@@ -1003,9 +1068,9 @@ if ( ! class_exists( 'OceanWP_Post_Settings_Output' ) ) {
 			$sidebars_width             = get_post_meta( $id, 'ocean_both_sidebars_sidebars_width', true );
 
 			$menu_font_family           = get_post_meta( $id, 'ocean_menu_typo_font_family', true );
-			$menu_font_size             = get_post_meta( $id, 'ocean_menu_typo_font_size', true );
-			$menu_font_size_tablet      = get_post_meta( $id, 'ocean_menu_typo_font_size_tablet', true );
-			$menu_font_size_mobile      = get_post_meta( $id, 'ocean_menu_typo_font_size_mobile', true );
+			$menu_font_size             = ops_sanitize_css_length( get_post_meta( $id, 'ocean_menu_typo_font_size', true ) );
+			$menu_font_size_tablet      = ops_sanitize_css_length( get_post_meta( $id, 'ocean_menu_typo_font_size_tablet', true ) );
+			$menu_font_size_mobile      = ops_sanitize_css_length( get_post_meta( $id, 'ocean_menu_typo_font_size_mobile', true ) );
 			$menu_font_size_unit        = get_post_meta( $id, 'ocean_menu_typo_font_size_unit', true );
 			$menu_font_weight           = get_post_meta( $id, 'ocean_menu_typo_font_weight', true );
 			$menu_font_weight_tablet    = get_post_meta( $id, 'ocean_menu_typo_font_weight_tablet', true );
@@ -1013,13 +1078,13 @@ if ( ! class_exists( 'OceanWP_Post_Settings_Output' ) ) {
 			$menu_text_transform        = get_post_meta( $id, 'ocean_menu_typo_transform', true );
 			$menu_text_transform_tablet = get_post_meta( $id, 'ocean_menu_typo_transform_tablet', true );
 			$menu_text_transform_mobile = get_post_meta( $id, 'ocean_menu_typo_transform_mobile', true );
-			$menu_line_height           = get_post_meta( $id, 'ocean_menu_typo_line_height', true );
-			$menu_line_height_tablet    = get_post_meta( $id, 'ocean_menu_typo_line_height_tablet', true );
-			$menu_line_height_mobile    = get_post_meta( $id, 'ocean_menu_typo_line_height_mobile', true );
+			$menu_line_height           = ops_sanitize_css_length( get_post_meta( $id, 'ocean_menu_typo_line_height', true ) );
+			$menu_line_height_tablet    = ops_sanitize_css_length( get_post_meta( $id, 'ocean_menu_typo_line_height_tablet', true ) );
+			$menu_line_height_mobile    = ops_sanitize_css_length( get_post_meta( $id, 'ocean_menu_typo_line_height_mobile', true ) );
 			$menu_line_height_unit      = get_post_meta( $id, 'ocean_menu_typo_line_height_unit', true );
-			$menu_letter_spacing        = get_post_meta( $id, 'ocean_menu_typo_spacing', true );
-			$menu_letter_spacing_tablet = get_post_meta( $id, 'ocean_menu_typo_spacing_tablet', true );
-			$menu_letter_spacing_mobile = get_post_meta( $id, 'ocean_menu_typo_spacing_mobile', true );
+			$menu_letter_spacing        = ops_sanitize_css_length( get_post_meta( $id, 'ocean_menu_typo_spacing', true ) );
+			$menu_letter_spacing_tablet = ops_sanitize_css_length( get_post_meta( $id, 'ocean_menu_typo_spacing_tablet', true ) );
+			$menu_letter_spacing_mobile = ops_sanitize_css_length( get_post_meta( $id, 'ocean_menu_typo_spacing_mobile', true ) );
 			$menu_letter_spacing_unit   = get_post_meta( $id, 'ocean_menu_typo_spacing_unit', true );
 
 			$menu_font_size_unit      = $menu_font_size_unit ? $menu_font_size_unit : 'px';
@@ -1063,13 +1128,13 @@ if ( ! class_exists( 'OceanWP_Post_Settings_Output' ) ) {
 			}
 			// Add menu font size
 			if ( ! empty( $menu_font_size ) ) {
-				$menu_typo_css .= 'font-size:' . $menu_font_size . '' . $menu_font_size_unit . ';';
+				$menu_typo_css .= 'font-size:' . self::menu_typo_length( $menu_font_size, $menu_font_size_unit ) . ';';
 			}
 			if ( ! empty( $menu_font_size_tablet ) ) {
-				$menu_typo_tablet_css .= 'font-size:' . $menu_font_size_tablet . '' . $menu_font_size_unit . ';';
+				$menu_typo_tablet_css .= 'font-size:' . self::menu_typo_length( $menu_font_size_tablet, $menu_font_size_unit ) . ';';
 			}
 			if ( ! empty( $menu_font_size_mobile ) ) {
-				$menu_typo_mobile_css .= 'font-size:' . $menu_font_size_mobile . '' . $menu_font_size_unit . ';';
+				$menu_typo_mobile_css .= 'font-size:' . self::menu_typo_length( $menu_font_size_mobile, $menu_font_size_unit ) . ';';
 			}
 
 			// Add menu font weight
@@ -1096,38 +1161,50 @@ if ( ! class_exists( 'OceanWP_Post_Settings_Output' ) ) {
 
 			// Add menu line height
 			if ( ! empty( $menu_line_height ) ) {
-				$menu_typo_css .= 'line-height:' . $menu_line_height . '' . $menu_line_height_unit . ';';
+				$menu_typo_css .= 'line-height:' . self::menu_typo_length( $menu_line_height, $menu_line_height_unit ) . ';';
 			}
 			if ( ! empty( $menu_line_height_tablet ) ) {
-				$menu_typo_tablet_css .= 'line-height:' . $menu_line_height_tablet . '' . $menu_line_height_unit . ';';
+				$menu_typo_tablet_css .= 'line-height:' . self::menu_typo_length( $menu_line_height_tablet, $menu_line_height_unit ) . ';';
 			}
 			if ( ! empty( $menu_line_height_mobile ) ) {
-				$menu_typo_mobile_css .= 'line-height:' . $menu_line_height_mobile . '' . $menu_line_height_unit . ';';
+				$menu_typo_mobile_css .= 'line-height:' . self::menu_typo_length( $menu_line_height_mobile, $menu_line_height_unit ) . ';';
 			}
 
 			// Add menu letter spacing
 			if ( ! empty( $menu_letter_spacing ) ) {
-				$menu_typo_css .= 'letter-spacing:' . $menu_letter_spacing . '' . $menu_letter_spacing_unit . ';';
+				$menu_typo_css .= 'letter-spacing:' . self::menu_typo_length( $menu_letter_spacing, $menu_letter_spacing_unit ) . ';';
 			}
 			if ( ! empty( $menu_letter_spacing_tablet ) ) {
-				$menu_typo_tablet_css .= 'letter-spacing:' . $menu_letter_spacing_tablet . '' . $menu_letter_spacing_unit . ';';
+				$menu_typo_tablet_css .= 'letter-spacing:' . self::menu_typo_length( $menu_letter_spacing_tablet, $menu_letter_spacing_unit ) . ';';
 			}
 			if ( ! empty( $menu_letter_spacing_mobile ) ) {
-				$menu_typo_mobile_css .= 'letter-spacing:' . $menu_letter_spacing_mobile . '' . $menu_letter_spacing_unit . ';';
+				$menu_typo_mobile_css .= 'letter-spacing:' . self::menu_typo_length( $menu_letter_spacing_mobile, $menu_letter_spacing_unit ) . ';';
+			}
+
+			// Pages saved before this version keep their look until they are saved again: their tablet
+			// and mobile sizes never applied, and the mobile menu button (a <button> with OceanWP's
+			// semantic mobile header) never got the menu typography.
+			$saved_with_breakpoints = self::menu_typo_breakpoints_apply( $id );
+			$menu_typo_selector     = '#site-navigation-wrap .dropdown-menu > li > a, .oceanwp-mobile-menu-icon a';
+			if ( $saved_with_breakpoints ) {
+				$menu_typo_selector .= ', .oceanwp-mobile-menu-icon .mobile-menu';
+			} else {
+				$menu_typo_tablet_css = '';
+				$menu_typo_mobile_css = '';
 			}
 
 			// Menu typography css
 			if ( ! empty( $menu_typo_css ) ) {
-				$css .= '#site-navigation-wrap .dropdown-menu > li > a, .oceanwp-mobile-menu-icon a {'. $menu_typo_css .'}';
+				$css .= $menu_typo_selector . ' {'. $menu_typo_css .'}';
 			}
 			if ( ! empty( $menu_typo_tablet_css ) ) {
-				$css .= '@media only screen and (max-width: 768x){
-					#site-navigation-wrap .dropdown-menu > li > a, .oceanwp-mobile-menu-icon a {'. $menu_typo_tablet_css .'}
+				$css .= '@media only screen and (max-width: 768px){
+					' . $menu_typo_selector . ' {'. $menu_typo_tablet_css .'}
 				}';
 			}
 			if ( ! empty( $menu_typo_mobile_css ) ) {
-				$css .= '@media only screen and (max-width: 480x){
-					#site-navigation-wrap .dropdown-menu > li > a, .oceanwp-mobile-menu-icon a {'. $menu_typo_mobile_css .'}
+				$css .= '@media only screen and (max-width: 480px){
+					' . $menu_typo_selector . ' {'. $menu_typo_mobile_css .'}
 				}';
 			}
 

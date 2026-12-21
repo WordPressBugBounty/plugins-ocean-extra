@@ -973,7 +973,7 @@ if ( ! class_exists( 'OceanWP_Demos' ) ) {
 		 */
 		public static function ajax_demo_data() {
 
-			if ( !current_user_can('manage_options')||! wp_verify_nonce( $_GET['demo_data_nonce'], 'get-demo-data' ) ) {
+			if ( !current_user_can('manage_options')||! wp_verify_nonce( isset( $_GET['demo_data_nonce'] ) ? sanitize_key( wp_unslash( $_GET['demo_data_nonce'] ) ) : '', 'get-demo-data' ) ) {
 				die( 'This action was stopped for security purposes.' );
 			}
 
@@ -1245,7 +1245,7 @@ if ( ! class_exists( 'OceanWP_Demos' ) ) {
 		 * @since 1.4.5
 		 */
 		public static function ajax_import_xml() {
-			if ( !current_user_can('manage_options')||! wp_verify_nonce( $_POST['owp_import_demo_data_nonce'], 'owp_import_demo_data_nonce' ) ) {
+			if ( !current_user_can('manage_options')||! wp_verify_nonce( isset( $_POST['owp_import_demo_data_nonce'] ) ? sanitize_key( wp_unslash( $_POST['owp_import_demo_data_nonce'] ) ) : '', 'owp_import_demo_data_nonce' ) ) {
 				die( 'This action was stopped for security purposes.' );
 			}
 
@@ -1294,7 +1294,7 @@ if ( ! class_exists( 'OceanWP_Demos' ) ) {
 		 * @since 1.4.5
 		 */
 		public static function ajax_import_theme_settings() {
-			if (!current_user_can('manage_options') || ! wp_verify_nonce( $_POST['owp_import_demo_data_nonce'], 'owp_import_demo_data_nonce' ) ) {
+			if (!current_user_can('manage_options') || ! wp_verify_nonce( isset( $_POST['owp_import_demo_data_nonce'] ) ? sanitize_key( wp_unslash( $_POST['owp_import_demo_data_nonce'] ) ) : '', 'owp_import_demo_data_nonce' ) ) {
 				die( 'This action was stopped for security purposes.' );
 			}
 
@@ -1334,7 +1334,7 @@ if ( ! class_exists( 'OceanWP_Demos' ) ) {
 		 * @since 1.4.5
 		 */
 		public static function ajax_import_widgets() {
-			if (!current_user_can('manage_options') || ! wp_verify_nonce( $_POST['owp_import_demo_data_nonce'], 'owp_import_demo_data_nonce' ) ) {
+			if (!current_user_can('manage_options') || ! wp_verify_nonce( isset( $_POST['owp_import_demo_data_nonce'] ) ? sanitize_key( wp_unslash( $_POST['owp_import_demo_data_nonce'] ) ) : '', 'owp_import_demo_data_nonce' ) ) {
 				die( 'This action was stopped for security purposes.' );
 			}
 
@@ -1374,7 +1374,7 @@ if ( ! class_exists( 'OceanWP_Demos' ) ) {
 		 * @since 1.4.5
 		 */
 		public static function ajax_import_forms() {
-			if ( !current_user_can('manage_options') ||! wp_verify_nonce( $_POST['owp_import_demo_data_nonce'], 'owp_import_demo_data_nonce' ) ) {
+			if ( !current_user_can('manage_options') ||! wp_verify_nonce( isset( $_POST['owp_import_demo_data_nonce'] ) ? sanitize_key( wp_unslash( $_POST['owp_import_demo_data_nonce'] ) ) : '', 'owp_import_demo_data_nonce' ) ) {
 				die( 'This action was stopped for security purposes.' );
 			}
 
@@ -1414,7 +1414,7 @@ if ( ! class_exists( 'OceanWP_Demos' ) ) {
 		 * @since 1.4.5
 		 */
 		public static function ajax_after_import() {
-			if ( ! current_user_can('manage_options') || ! wp_verify_nonce( $_POST['owp_import_demo_data_nonce'], 'owp_import_demo_data_nonce' ) ) {
+			if ( ! current_user_can('manage_options') || ! wp_verify_nonce( isset( $_POST['owp_import_demo_data_nonce'] ) ? sanitize_key( wp_unslash( $_POST['owp_import_demo_data_nonce'] ) ) : '', 'owp_import_demo_data_nonce' ) ) {
 				die( 'This action was stopped for security purposes.' );
 			}
 

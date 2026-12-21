@@ -123,7 +123,7 @@ class Ocean_Extra_New_Theme_Panel {
 		$params = array();
 		parse_str( $_POST['form_fields'], $params );
 
-		OceanWP_Theme_Panel::check_ajax_access( $params['customizer_control_nonce'], 'customizer_control' );
+		OceanWP_Theme_Panel::check_ajax_access( isset( $params['customizer_control_nonce'] ) ? $params['customizer_control_nonce'] : '', 'customizer_control' );
 
 		if ( empty( $params['option_name'] ) ) {
 			wp_send_json_error(
@@ -134,6 +134,13 @@ class Ocean_Extra_New_Theme_Panel {
 		}
 
 		$option = trim( $params['option_name'] );
+		if ( ! in_array( $option, self::get_allowed_option_names( 'customizer' ), true ) ) {
+			wp_send_json_error(
+				array(
+					'message' => esc_html__( 'Something went wrong', 'ocean-extra' ),
+				)
+			);
+		}
 		$value  = null;
 		if ( isset( $params[ $option ] ) ) {
 			$value = $params[ $option ];
@@ -164,7 +171,7 @@ class Ocean_Extra_New_Theme_Panel {
 		$params = array();
 		parse_str( $_POST['form_fields'], $params );
 
-		OceanWP_Theme_Panel::check_ajax_access( $_POST['nonce'], 'oceanwp_theme_panel' );
+		OceanWP_Theme_Panel::check_ajax_access( isset( $_POST['nonce'] ) ? $_POST['nonce'] : '', 'oceanwp_theme_panel' );
 
 		if ( empty( $params['option_name'] ) ) {
 			wp_send_json_error(
@@ -175,6 +182,13 @@ class Ocean_Extra_New_Theme_Panel {
 		}
 
 		$option = trim( $params['option_name'] );
+		if ( ! in_array( $option, self::get_allowed_option_names( 'panel' ), true ) ) {
+			wp_send_json_error(
+				array(
+					'message' => esc_html__( 'Something went wrong', 'ocean-extra' ),
+				)
+			);
+		}
 		$value  = array();
 		if ( isset( $params[ $option ] ) ) {
 			$value = $params[ $option ];
@@ -195,7 +209,7 @@ class Ocean_Extra_New_Theme_Panel {
 		$params = array();
 		parse_str( $_POST['form_fields'], $params );
 
-		OceanWP_Theme_Panel::check_ajax_access( $_POST['nonce'], 'oceanwp_theme_panel' );
+		OceanWP_Theme_Panel::check_ajax_access( isset( $_POST['nonce'] ) ? $_POST['nonce'] : '', 'oceanwp_theme_panel' );
 
 		if ( empty( $_POST['settings_for'] ) ) {
 			wp_send_json_error(
@@ -255,7 +269,7 @@ class Ocean_Extra_New_Theme_Panel {
 	public function save_single_option() {
 		$params = $_POST;
 
-		OceanWP_Theme_Panel::check_ajax_access( $params['_nonce'], 'ocean_save_single_option' );
+		OceanWP_Theme_Panel::check_ajax_access( isset( $params['_nonce'] ) ? $params['_nonce'] : '', 'ocean_save_single_option' );
 
 		if ( empty( $params['option_name'] ) ) {
 			wp_send_json_error(
@@ -266,6 +280,13 @@ class Ocean_Extra_New_Theme_Panel {
 		}
 
 		$option = trim( $params['option_name'] );
+		if ( ! in_array( $option, self::get_allowed_option_names( 'single' ), true ) ) {
+			wp_send_json_error(
+				array(
+					'message' => esc_html__( 'Something went wrong', 'ocean-extra' ),
+				)
+			);
+		}
 		$value  = null;
 		if ( isset( $params['value'] ) ) {
 			$value = $params['value'];
@@ -292,7 +313,7 @@ class Ocean_Extra_New_Theme_Panel {
 
 	public function customizer_reset() {
 
-		OceanWP_Theme_Panel::check_ajax_access( $_POST['_nonce'], 'customizer_reset' );
+		OceanWP_Theme_Panel::check_ajax_access( isset( $_POST['_nonce'] ) ? $_POST['_nonce'] : '', 'customizer_reset' );
 
 		$theme               = wp_get_theme();
 		$themename           = strtolower( $theme->name );
@@ -310,7 +331,7 @@ class Ocean_Extra_New_Theme_Panel {
 
 	public function customizer_export() {
 
-		OceanWP_Theme_Panel::check_ajax_access( $_POST['_nonce'], 'customizer_export', 'echo' );
+		OceanWP_Theme_Panel::check_ajax_access( isset( $_POST['_nonce'] ) ? $_POST['_nonce'] : '', 'customizer_export', 'echo' );
 
 		$mods = get_theme_mods();
 		$data = array(
@@ -348,7 +369,7 @@ class Ocean_Extra_New_Theme_Panel {
 	 */
 	public function child_theme_install() {
 
-		OceanWP_Theme_Panel::check_ajax_access( $_POST['nonce'], 'oceanwp_theme_panel' );
+		OceanWP_Theme_Panel::check_ajax_access( isset( $_POST['nonce'] ) ? $_POST['nonce'] : '', 'oceanwp_theme_panel' );
 
 		if ( file_exists( get_theme_root() . '/oceanwp-child-theme-master' ) ) {
 			wp_send_json_error( array( 'message' => esc_html__( 'Child theme already installed', 'oceanwp' ) ) );
@@ -383,7 +404,7 @@ class Ocean_Extra_New_Theme_Panel {
 
 	public function customizer_import() {
 
-		OceanWP_Theme_Panel::check_ajax_access( $_POST['_nonce'], 'customizer_import', true );
+		OceanWP_Theme_Panel::check_ajax_access( isset( $_POST['_nonce'] ) ? $_POST['_nonce'] : '', 'customizer_import', true );
 
 		if ( empty( $_FILES['file'] ) ) {
 			wp_send_json_error( array( 'message' => esc_html__( 'Something went wrong', 'ocean-extra' ) ) );
@@ -505,6 +526,43 @@ class Ocean_Extra_New_Theme_Panel {
 		return $settings;
 	}
 
+
+	/**
+	 * Options each panel save handler may write.
+	 *
+	 * @param string $handler 'customizer', 'panel' or 'single'.
+	 * @return array Option names.
+	 */
+	public static function get_allowed_option_names( $handler ) {
+		$allowed = array(
+			'customizer' => array(
+				'oe_panels_settings',
+			),
+			'panel'      => array(
+				'oe_metabox_posttypes_settings',
+				'oe_widgets_settings',
+				'oe_elementor_widgets_settings',
+				'oe_gutenberg_blocks_settings',
+				'opd_elementor_library_tags',
+			),
+			'single'     => array(
+				'oe_library_active_status',
+				'oe_notification_active_status',
+				'oe_disable_edit_post_active_status',
+				'oe_display_front_end_style_editor_active_status',
+				'oe_svg_support_active_status',
+				'oe_install_demos_active',
+				'disable_ocean_elementor_library',
+				'opd_pixel_tracker_enable',
+				'opd_popup_builder_enable',
+				'opd_cpt_manager_enable',
+			),
+		);
+
+		$names = isset( $allowed[ $handler ] ) ? $allowed[ $handler ] : array();
+
+		return (array) apply_filters( 'oe_theme_panel_allowed_option_names', $names, $handler );
+	}
 
 	/**
 	 * Return customizer panels

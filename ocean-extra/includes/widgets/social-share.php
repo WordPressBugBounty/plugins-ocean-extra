@@ -410,6 +410,11 @@ if ( ! class_exists( 'Ocean_Extra_Social_Share_Widget' ) ) {
 		 * @param array $instance Previously saved values from database.
 		 */
 		public function colors( $args, $instance ) {
+			// the_widget() passes no widget ID, so there is no element to scope the colors to.
+			if ( empty( $args['widget_id'] ) ) {
+				return;
+			}
+
 			// get the widget ID
 			$id = $args['widget_id'];
 

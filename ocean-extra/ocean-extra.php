@@ -3,11 +3,11 @@
  * Plugin Name:         Ocean Extra
  * Plugin URI:          https://oceanwp.org/extension/ocean-extra/
  * Description:         Add extra features and flexibility to your OceanWP theme for a turbocharged premium experience and full control over every aspect of your website.
- * Version:             2.6.5
+ * Version:             2.7.0
  * Author:              OceanWP
  * Author URI:          https://oceanwp.org/
  * Requires at least:   5.9
- * Tested up to:        7.1
+ * Tested up to:        7.2
  * OceanWP requires at least: 4.2.2
  * Text Domain: ocean-extra
  * Domain Path: /languages
@@ -385,6 +385,13 @@ final class Ocean_Extra {
 			|| 'sfwd-lessons' === $post_type
 			|| 'sfwd-topic' === $post_type
 			|| 'ld-exam' === $post_type ) {
+			// supports can be missing, false (no features) or one feature as text, as well as a list.
+			if ( empty( $args['supports'] ) ) {
+				$args['supports'] = array();
+			} elseif ( ! is_array( $args['supports'] ) ) {
+				$args['supports'] = array( $args['supports'] );
+			}
+
 			$args['supports'][] = 'custom-fields';
 		}
 
@@ -440,8 +447,11 @@ final class Ocean_Extra {
 	 */
 	public static function customize_register( $wp_customize ) {
 
-		// Move custom css setting
-		$wp_customize->get_control( 'custom_css' )->section = 'ocean_custom_code_panel';
+		// Move custom css setting. Another plugin may have removed the control.
+		$control = $wp_customize->get_control( 'custom_css' );
+		if ( $control ) {
+			$control->section = 'ocean_custom_code_panel';
+		}
 
 	}
 
@@ -491,7 +501,7 @@ final class Ocean_Extra {
 			require_once OE_PATH . '/includes/panel/notice.php';
 			require_once OE_PATH . '/includes/walker.php';
 			require_once OE_PATH . '/includes/ocean-extra-strings.php';
-			require_once OE_PATH . '/includes/mautic.php';
+			require_once OE_PATH . '/includes/newsletter-signup.php';
 			require_once OE_PATH . '/includes/dashboard.php';
 			// require_once OE_PATH . '/includes/panel/demos.php';
 			require_once OE_PATH . '/includes/plugins-tab.php';
@@ -596,6 +606,9 @@ final class Ocean_Extra {
 		// Description
 		if ( is_category() || is_tag() || is_tax() ) {
 			$description = strip_shortcodes( wp_strip_all_tags( term_description() ) );
+		} elseif ( post_password_required() ) {
+			// Keep the text of a password protected post out of the page head.
+			$description = '';
 		} else {
 			$description = html_entity_decode( htmlspecialchars_decode( oceanwp_excerpt( 40 ) ) );
 		}
@@ -831,7 +844,8 @@ if ( ! function_exists( 'ocean_link_rel' ) ) {
 				$link_rel = 'rel="nofollow"';
 				$ocean_sr = '';
 			}
-		} elseif ( $nofollow === 'no' || $nofollow === '' ) {
+		} else {
+			// 'no', '' and any other value: a link that is followed.
 			if ( $target === 'blank' ) {
 				$link_rel = 'rel="noopener noreferrer"';
 				$ocean_sr = $ocean_srt;

@@ -69,7 +69,8 @@ final class OE_Menu_Icons_Meta {
 		if ( isset( $value['position'] ) &&
 			! in_array( $value['position'], array( 'before', 'after', 'below' ), true )
 		) {
-			$value['position'] = $defaults['position'];
+			// The front end passes no defaults: keep no position, which shows the icon before the label as before.
+			$value['position'] = isset( $defaults['position'] ) ? $defaults['position'] : null;
 		}
 
 		if ( isset( $value['size'] ) && ! isset( $value['font_size'] ) ) {

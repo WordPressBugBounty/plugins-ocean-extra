@@ -420,7 +420,7 @@ if (!class_exists('OE_Onboarding_Site_Templates_Import_Data')) {
                 ));
             }
 
-			if ( $_POST['xml_import_status'] === 'success' ) {
+			if ( isset( $_POST['xml_import_status'] ) && 'success' === $_POST['xml_import_status'] ) {
 
 
 				// Elementor width setting
@@ -501,8 +501,12 @@ if (!class_exists('OE_Onboarding_Site_Templates_Import_Data')) {
 
                 if ( isset($homepage_title) && ! empty($homepage_title) ) {
                     $home_page = oe_get_page_by_title($homepage_title);
-                    update_option( 'show_on_front', 'page' );
-                    update_option( 'page_on_front', $home_page->ID );
+
+                    // No page with that title: keep the site's reading settings.
+                    if ( $home_page instanceof WP_Post ) {
+                        update_option( 'show_on_front', 'page' );
+                        update_option( 'page_on_front', $home_page->ID );
+                    }
                 }
 
                 if ( isset($blog_title) && ! empty($blog_title) ) {

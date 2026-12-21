@@ -48,12 +48,27 @@ if ( ! class_exists( 'OceanWP_Custom_Code_Customizer' ) ) :
 			);
 
 			/**
+			 * Filters the capability a user needs, on top of edit_theme_options, to edit the
+			 * Custom JS. JavaScript runs on every page, so like core's Additional CSS it needs
+			 * unfiltered_html by default. Return another capability to grant access on purpose
+			 * (for example to multisite site administrators or Shop Managers).
+			 *
+			 * @param string $capability Capability name. Default 'unfiltered_html'.
+			 * @since 2.7.0
+			 */
+			$js_capability = apply_filters( 'ocean_custom_js_capability', 'unfiltered_html' );
+			if ( ! is_string( $js_capability ) || '' === $js_capability ) {
+				$js_capability = 'unfiltered_html';
+			}
+
+			/**
 			 * Custom JS
 			 */
 			$wp_customize->add_setting(
 				'ocean_custom_js',
 				array(
 					'transport'         => 'postMessage',
+					'capability'        => current_user_can( $js_capability ) ? 'edit_theme_options' : 'do_not_allow',
 					'sanitize_callback' => false,
 				)
 			);
